@@ -18,7 +18,7 @@ const Footer = () => {
         <div className="text-center mb-14">
           <div className="flex flex-col items-center gap-3">
             <img
-              src="/logo-kairos-transparent.png"
+              src="/logo-kairos-128.webp" width="128" height="128"
               alt="KAIROS KINÉ logo"
               className="h-16 w-16 object-contain"
               style={{ filter: 'drop-shadow(0 0 12px rgba(150, 165, 117,0.15))' }}

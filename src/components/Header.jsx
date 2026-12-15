@@ -69,7 +69,7 @@ const Header = () => {
             {/* Logo mark */}
             <div className="relative shrink-0">
               <img
-                src="/logo-kairos-transparent.png"
+                src="/logo-kairos-128.webp" width="128" height="128"
                 alt="KAIROS KINÉ logo"
                 className="h-9 w-9 md:h-10 md:w-10 object-contain transition-all duration-300 group-hover:drop-shadow-[0_0_8px_rgba(150, 165, 117,0.5)]"
               />
