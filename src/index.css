@@ -197,6 +197,21 @@
   to { opacity: 1; transform: translateY(0); filter: blur(0px); }
 }
 
+/* Entrée du hero en CSS pur : visible dès le HTML prérendu, sans attendre le JavaScript */
+@keyframes hero-in {
+  from { opacity: 0; transform: translateY(var(--hero-y, 20px)) scale(var(--hero-s, 1)); filter: blur(var(--hero-blur, 0px)); }
+  to { opacity: 1; transform: none; filter: none; }
+}
+@keyframes hero-line {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+.hero-in { animation: hero-in var(--hero-d, 0.8s) cubic-bezier(0.16, 1, 0.3, 1) var(--hero-delay, 0s) both; }
+.hero-line { animation: hero-line 1s cubic-bezier(0.16, 1, 0.3, 1) 1s both; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-in, .hero-line { animation-duration: 0.3s; animation-delay: 0s; --hero-y: 0px; --hero-blur: 0px; --hero-s: 1; }
+}
+
 @keyframes line-grow {
   from { scaleY: 0; }
   to { scaleY: 1; }
