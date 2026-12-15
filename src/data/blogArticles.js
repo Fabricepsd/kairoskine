@@ -540,7 +540,7 @@ const blogArticles = [
       { type: 'evidence', title: 'Ce que dit la science', content: '**Menke (2014, Journal of Bodywork and Movement Therapies)** : aucune différence significative de résultats entre manipulation ostéopathique et kinésithérapique pour la lombalgie. **UK BEAM Trial (2004, BMJ)** — essai sur 1 334 patients : manipulation vertébrale + exercice = meilleurs résultats que manipulation seule. C\'est exactement l\'approche d\'un kiné en thérapie manuelle : combiner la main et le mouvement.' },
       { type: 'heading', level: 2, content: 'Quand aller chez le kiné plutôt que chez l\'ostéo ?' },
       { type: 'list', items: [
-        '**Vous avez une ordonnance** → kiné (remboursé)',
+        '**Vous avez une ordonnance** (ou relevez de l\'accès direct) → kiné (remboursé)',
         '**Vous avez besoin de rééducation** (post-opératoire, entorse, tendinopathie) → kiné',
         '**Vous voulez des techniques manuelles + exercices** → kiné en thérapie manuelle',
         '**Vous voulez du [dry needling](/blog/dry-needling-kinesitherapie-lyon)** → kiné (les ostéos n\'ont pas le droit d\'utiliser des aiguilles)',

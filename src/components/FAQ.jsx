@@ -1,3 +1,4 @@
+import { DIRECT_ACCESS_ANSWER } from '@/data/directAccess';
 import React, { useState, useRef } from 'react';
 import { motion, useInView, AnimatePresence, useReducedMotion } from 'framer-motion';
 import { Helmet } from 'react-helmet';
@@ -22,7 +23,7 @@ const faqData = [
   },
   {
     question: "Faut-il une ordonnance pour consulter ?",
-    answer: "Oui, une ordonnance de votre médecin est nécessaire pour bénéficier du remboursement par la Sécurité Sociale. Sans ordonnance, la séance reste possible mais ne sera pas prise en charge par la CPAM (uniquement par la mutuelle si votre contrat le prévoit).",
+    answer: DIRECT_ACCESS_ANSWER,
   },
   {
     question: "Quelles pathologies prenez-vous en charge ?",

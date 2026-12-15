@@ -1,8 +1,8 @@
 import React from 'react';
 import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
-import { NAP, LOCATIONS } from '@/config/nap';
-import { PageHero, Section, SectionHeading, Card, Dot, Steps, Faq, RelatedLinks, PrimaryButton, SecondaryButton } from '@/components/ui/PageParts';
+import { NAP, LOCATIONS, OPENING_HOURS } from '@/config/nap';
+import { PageHero, Section, SectionHeading, Card, Dot, Steps, Faq, RelatedLinks, PrimaryButton, SecondaryButton, DirectAccessSection } from '@/components/ui/PageParts';
 import { absoluteUrl, locationNode, OG_IMAGE, SITE_URL } from '@/lib/seo';
 
 /**
@@ -74,7 +74,7 @@ const faq = (placeLabel) => [
   },
   {
     q: `Comment prendre rendez-vous à ${placeLabel} ?`,
-    a: 'Via Doctolib, en ligne, ou par téléphone. Une ordonnance de votre médecin est nécessaire pour être pris en charge.',
+    a: 'Via Doctolib, en ligne, ou par téléphone. Vous pouvez venir avec ou sans ordonnance (accès direct, voir la section dédiée).',
   },
   {
     q: 'Y a-t-il des contre-indications ?',
@@ -190,7 +190,9 @@ const DryNeedlingLocationPage = ({ slug }) => {
           />
         </Section>
 
-        <Section alt>
+        <DirectAccessSection alt />
+
+        <Section>
           <div className="grid md:grid-cols-2 gap-6">
             <Card className="p-8">
               <h2 className="font-display text-3xl font-bold text-off-white mb-4">Tarifs et remboursement</h2>
@@ -208,16 +210,21 @@ const DryNeedlingLocationPage = ({ slug }) => {
               <ul className="space-y-2 text-off-white/60 font-light text-sm leading-relaxed">
                 {page.access.map((a) => <li key={a}>{a}</li>)}
               </ul>
+              <ul className="mt-5 pt-5 border-t border-white/5 space-y-1 text-off-white/55 font-light text-sm">
+                {OPENING_HOURS.map((h) => (
+                  <li key={h.label} className="flex justify-between max-w-[16rem]"><span>{h.label}</span><span>{h.opens.replace(':', 'h')} – {h.closes.replace(':', 'h')}</span></li>
+                ))}
+              </ul>
             </Card>
           </div>
         </Section>
 
-        <Section>
+        <Section alt>
           <SectionHeading eyebrow="FAQ">Questions fréquentes</SectionHeading>
           <Faq items={questions} />
         </Section>
 
-        <Section alt>
+        <Section>
           <RelatedLinks
             links={[
               { to: page.other.path, label: page.otherLabel },
