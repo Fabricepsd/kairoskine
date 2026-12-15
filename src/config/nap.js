@@ -32,7 +32,7 @@ export const NAP = {
   email: 'ponsoda.fabrice@gmail.com',
 
   // Web
-  siteUrl: 'https://www.kairoskine.fr',
+  siteUrl: 'https://kairoskine.fr',
   doctolibUrl: 'https://www.doctolib.fr/masseur-kinesitherapeute/lyon/fabrice-ponsoda',
   instagramHandle: '@kairos.kine',
   instagramUrl: 'https://www.instagram.com/kairos.kine?igsh=anh5ejNkZDQ2NjM%3D&utm_source=qr',
@@ -41,6 +41,35 @@ export const NAP = {
   conventionFee: '~17 €',
   overrunFee: '30 €',
   totalFee: '~47-50 €',
+};
+
+/**
+ * Lieux d'exercice (2 cabinets). Chaque lieu a sa page « dry needling ».
+ * Lyon 7 : cabinet Chevreul Santé (adresse à confirmer si elle change).
+ */
+export const LOCATIONS = {
+  saintGenis: {
+    key: 'saint-genis-laval',
+    name: 'KAIROS KINÉ — Saint-Genis-Laval',
+    shortName: 'Saint-Genis-Laval',
+    streetAddress: NAP.streetAddress,
+    postalCode: NAP.postalCode,
+    city: NAP.city,
+    geoLat: NAP.geoLat,
+    geoLng: NAP.geoLng,
+    path: '/dry-needling-saint-genis-laval',
+  },
+  lyon7: {
+    key: 'lyon-7',
+    name: 'KAIROS KINÉ — Lyon 7 (Chevreul Santé)',
+    shortName: 'Lyon 7',
+    streetAddress: '84 rue Chevreul',
+    postalCode: '69007',
+    city: 'Lyon',
+    geoLat: null, // à renseigner (coordonnées exactes du 84 rue Chevreul)
+    geoLng: null,
+    path: '/dry-needling-lyon',
+  },
 };
 
 /** Adresse complète sur une ligne (UI + aria-label) */
@@ -55,3 +84,16 @@ export const NAP_POSTAL_ADDRESS = {
   addressCountry: NAP.country,
   addressRegion: NAP.region,
 };
+
+/** Adresse PostalAddress pour un lieu (JSON-LD) */
+export const postalAddressOf = (loc) => ({
+  '@type': 'PostalAddress',
+  streetAddress: loc.streetAddress,
+  addressLocality: loc.city,
+  postalCode: loc.postalCode,
+  addressCountry: NAP.country,
+  addressRegion: NAP.region,
+});
+
+/** Identifiant de profil Doctolib / réseaux — pour sameAs */
+export const SAME_AS = [NAP.doctolibUrl, NAP.instagramUrl];
