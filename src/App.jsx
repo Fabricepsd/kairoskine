@@ -10,6 +10,8 @@ import EntreprisesPage from '@/pages/EntreprisesPage';
 import LegalNotices from '@/components/LegalNotices';
 import PrivacyPolicy from '@/components/PrivacyPolicy';
 import NotFoundPage from '@/pages/NotFoundPage';
+import ManualTherapyLocationPage from '@/pages/ManualTherapyLocationPage';
+import PathologiesPage from '@/pages/PathologiesPage';
 import DryNeedlingLocationPage from '@/pages/DryNeedlingLocationPage';
 import { Toaster } from '@/components/ui/toaster';
 import CookieConsent from '@/components/CookieConsent';
@@ -37,6 +39,9 @@ function App() {
             <Route path="/brignais" element={<Navigate to="/" replace />} />
             <Route path="/dry-needling-saint-genis-laval" element={<DryNeedlingLocationPage slug="saint-genis-laval" />} />
             <Route path="/dry-needling-lyon" element={<DryNeedlingLocationPage slug="lyon" />} />
+            <Route path="/therapie-manuelle-saint-genis-laval" element={<ManualTherapyLocationPage slug="saint-genis-laval" />} />
+            <Route path="/therapie-manuelle-lyon" element={<ManualTherapyLocationPage slug="lyon" />} />
+            <Route path="/pathologies-traitees" element={<PathologiesPage />} />
             <Route path="/blog" element={<BlogPage />} />
             <Route path="/blog/:slug" element={<BlogArticlePage />} />
             <Route path="/entreprises" element={<EntreprisesPage />} />

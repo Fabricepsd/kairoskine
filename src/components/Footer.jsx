@@ -114,6 +114,15 @@ const Footer = () => {
             <Link to="/dry-needling-saint-genis-laval" className="text-white/25 hover:text-gold text-xs transition-colors duration-300 tracking-wider inline-block py-2 -my-2">
               Dry needling Saint-Genis-Laval
             </Link>
+            <Link to="/therapie-manuelle-lyon" className="text-white/25 hover:text-gold text-xs transition-colors duration-300 tracking-wider inline-block py-2 -my-2">
+              Thérapie manuelle Lyon 7
+            </Link>
+            <Link to="/therapie-manuelle-saint-genis-laval" className="text-white/25 hover:text-gold text-xs transition-colors duration-300 tracking-wider inline-block py-2 -my-2">
+              Thérapie manuelle Saint-Genis-Laval
+            </Link>
+            <Link to="/pathologies-traitees" className="text-white/25 hover:text-gold text-xs transition-colors duration-300 tracking-wider inline-block py-2 -my-2">
+              Douleurs traitées
+            </Link>
             <Link to="/entreprises" className="text-gold/40 hover:text-gold text-xs transition-colors duration-300 tracking-wider font-medium">
               Entreprises
             </Link>

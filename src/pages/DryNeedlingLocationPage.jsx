@@ -25,6 +25,7 @@ const PAGES = {
     ],
     other: LOCATIONS.lyon7,
     otherLabel: 'Dry needling à Lyon 7 (Chevreul Santé)',
+    manual: { path: '/therapie-manuelle-saint-genis-laval', label: 'Thérapie manuelle à Saint-Genis-Laval' },
   },
   lyon: {
     loc: LOCATIONS.lyon7,
@@ -41,6 +42,7 @@ const PAGES = {
     ],
     other: LOCATIONS.saintGenis,
     otherLabel: 'Dry needling à Saint-Genis-Laval',
+    manual: { path: '/therapie-manuelle-lyon', label: 'Thérapie manuelle à Lyon 7' },
   },
 };
 
@@ -217,6 +219,10 @@ const DryNeedlingLocationPage = ({ slug }) => {
           <p className="text-off-white/50 text-sm font-light border-t border-white/10 pt-6">
             Vous consultez aussi à proximité de l’autre cabinet ?{' '}
             <Link to={page.other.path} className="text-gold hover:text-gold-light">{page.otherLabel}</Link>
+            {' · '}
+            <Link to={page.manual.path} className="text-gold hover:text-gold-light">{page.manual.label}</Link>
+            {' · '}
+            <Link to="/pathologies-traitees" className="text-gold hover:text-gold-light">Douleurs prises en charge</Link>
             {' · '}
             <Link to="/blog/dry-needling-kinesitherapie-lyon" className="text-gold hover:text-gold-light">Dry needling : mécanisme et preuves scientifiques</Link>
           </p>

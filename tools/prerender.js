@@ -25,6 +25,9 @@ const routes = [
   { url: '/', priority: '1.0', freq: 'weekly' },
   { url: '/dry-needling-saint-genis-laval', priority: '0.9', freq: 'monthly' },
   { url: '/dry-needling-lyon', priority: '0.9', freq: 'monthly' },
+  { url: '/therapie-manuelle-saint-genis-laval', priority: '0.8', freq: 'monthly' },
+  { url: '/therapie-manuelle-lyon', priority: '0.8', freq: 'monthly' },
+  { url: '/pathologies-traitees', priority: '0.8', freq: 'monthly' },
   { url: '/blog', priority: '0.8', freq: 'weekly' },
   ...slugs.map((s) => ({ url: `/blog/${s}`, priority: '0.7', freq: 'monthly' })),
   { url: '/entreprises', priority: '0.6', freq: 'monthly' },
@@ -80,6 +83,9 @@ const llms = `# KAIROS KINÉ
 - [Accueil](${SITE}/): présentation, pathologies traitées, tarifs, FAQ
 - [Dry needling à Saint-Genis-Laval](${SITE}/dry-needling-saint-genis-laval): indications, déroulé, tarifs, accès
 - [Dry needling à Lyon 7](${SITE}/dry-needling-lyon): indications, déroulé, tarifs, accès
+- [Thérapie manuelle à Saint-Genis-Laval](${SITE}/therapie-manuelle-saint-genis-laval): techniques, indications, tarifs, accès
+- [Thérapie manuelle à Lyon 7](${SITE}/therapie-manuelle-lyon): techniques, indications, tarifs, accès
+- [Douleurs prises en charge](${SITE}/pathologies-traitees): dos, nuque, épaule, sciatique
 - [Blog](${SITE}/blog): articles sur les douleurs musculo-squelettiques
 ${slugs.map((s) => `- [${s}](${SITE}/blog/${s})`).join('\n')}
 `;
