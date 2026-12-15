@@ -43,7 +43,7 @@ const blogArticles = [
       },
       {
         type: 'callout', icon: '💡',
-        content: 'Chez KAIROS KINÉ à Brignais, le dépassement est de **30 €** par séance, soit un total d\'environ **47-50 €** (part conventionnée + dépassement). Voir les [tarifs détaillés](/brignais#brignais-pricing).',
+        content: 'Chez KAIROS KINÉ à Saint-Genis-Laval et Lyon 7, le dépassement est de **30 €** par séance, soit un total d\'environ **47-50 €** (part conventionnée + dépassement). Voir les [tarifs détaillés](/#brignais-pricing).',
       },
       { type: 'heading', level: 2, content: 'Pourquoi un kiné pratique-t-il un dépassement ?' },
       {
@@ -89,13 +89,13 @@ const blogArticles = [
       { type: 'heading', level: 2, content: 'Kinésithérapeute avec dépassement à Lyon' },
       {
         type: 'paragraph',
-        content: 'Au cabinet KAIROS KINÉ, situé au **163 rue du Général de Gaulle à Brignais** (10 min de Lyon et Saint-Genis-Laval), chaque séance est individuelle. Pas de machine, pas d\'attente. [Prendre rendez-vous →](/brignais#brignais-booking)',
+        content: 'Aux cabinets KAIROS KINÉ, à **Saint-Genis-Laval (50 avenue Chanoine Cartellier)** et à **Lyon 7 (Chevreul Santé, 84 rue Chevreul)**, chaque séance est individuelle. Pas de machine, pas d\'attente. [Prendre rendez-vous →](/#brignais-booking)',
       },
       {
         type: 'image',
         src: 'https://images.pexels.com/photos/5473186/pexels-photo-5473186.jpeg?auto=compress&cs=tinysrgb&w=800',
-        alt: 'Cabinet kinésithérapie Brignais — consultation individuelle thérapie manuelle Lyon',
-        caption: 'Consultation individuelle de 30 minutes au cabinet KAIROS KINÉ, Brignais',
+        alt: 'Cabinet kinésithérapie Saint-Genis-Laval — consultation individuelle thérapie manuelle Lyon',
+        caption: 'Consultation individuelle de 30 minutes au cabinet KAIROS KINÉ, Saint-Genis-Laval',
       },
     ],
   },
@@ -104,9 +104,9 @@ const blogArticles = [
     id: 'therapie-manuelle-kinesitherapeute-lyon',
     slug: 'therapie-manuelle-kinesitherapeute-lyon',
     title: 'Thérapie manuelle en kinésithérapie : quand les mains remplacent les machines',
-    subtitle: 'Tout savoir sur la thérapie manuelle structurelle pratiquée à Brignais, près de Lyon.',
+    subtitle: 'Tout savoir sur la thérapie manuelle structurelle pratiquée à Saint-Genis-Laval et Lyon 7.',
     metaTitle: 'Thérapie manuelle kiné Lyon & Saint-Genis-Laval — Techniques & indications | KAIROS KINÉ',
-    metaDescription: 'La thérapie manuelle en kinésithérapie : techniques, indications, preuves scientifiques. Cabinet spécialisé à Brignais, proche Lyon et Saint-Genis-Laval.',
+    metaDescription: 'La thérapie manuelle en kinésithérapie : techniques, indications, preuves scientifiques. Cabinets à Saint-Genis-Laval et Lyon 7.',
     metaKeywords: 'thérapie manuelle kiné, thérapie manuelle Lyon, kinésithérapeute thérapie manuelle Saint-Genis-Laval, manipulation articulaire, HVLA, mobilisation articulaire Brignais',
     date: '2025-05-10',
     readTime: '7 min',
@@ -124,7 +124,7 @@ const blogArticles = [
     sections: [
       {
         type: 'intro',
-        content: 'La **thérapie manuelle** est au cœur de ma pratique de kinésithérapeute à Brignais, près de Lyon. Ce n\'est pas "juste un massage" — c\'est une approche clinique structurée, basée sur l\'évaluation de chaque articulation et des techniques manuelles spécifiques pour restaurer le mouvement et soulager la douleur.',
+        content: 'La **thérapie manuelle** est au cœur de ma pratique de kinésithérapeute à Saint-Genis-Laval et Lyon 7. Ce n\'est pas "juste un massage" — c\'est une approche clinique structurée, basée sur l\'évaluation de chaque articulation et des techniques manuelles spécifiques pour restaurer le mouvement et soulager la douleur.',
       },
       { type: 'heading', level: 2, content: 'Qu\'est-ce que la thérapie manuelle structurelle ?' },
       {
@@ -139,7 +139,7 @@ const blogArticles = [
       {
         type: 'image',
         src: 'https://images.pexels.com/photos/4506110/pexels-photo-4506110.jpeg?auto=compress&cs=tinysrgb&w=800',
-        alt: 'Mobilisation cervicale — kiné mains sur nuque thérapie manuelle Brignais Lyon',
+        alt: 'Mobilisation cervicale — kiné mains sur nuque thérapie manuelle Saint-Genis-Laval Lyon',
         caption: 'Mobilisation cervicale — technique de thérapie manuelle structurelle',
       },
       { type: 'heading', level: 2, content: 'Les techniques utilisées' },
@@ -177,7 +177,7 @@ const blogArticles = [
       { type: 'heading', level: 2, content: 'Déroulement d\'une séance' },
       {
         type: 'paragraph',
-        content: 'Au cabinet KAIROS KINÉ à Brignais, chaque séance dure **30 minutes en individuel**. Réévaluation, traitement manuel, [dry needling](/blog/dry-needling-kinesitherapie-lyon) si nécessaire, et 2-3 exercices ciblés. Le [tarif et dépassement](/blog/depassement-honoraires-kinesitherapeute-lyon) sont transparents. [Prendre rendez-vous →](/brignais#brignais-booking)',
+        content: 'Au cabinet KAIROS KINÉ à Saint-Genis-Laval et Lyon 7, chaque séance dure **30 minutes en individuel**. Réévaluation, traitement manuel, [dry needling](/blog/dry-needling-kinesitherapie-lyon) si nécessaire, et 2-3 exercices ciblés. Le [tarif et dépassement](/blog/depassement-honoraires-kinesitherapeute-lyon) sont transparents. [Prendre rendez-vous →](/#brignais-booking)',
       },
     ],
   },
@@ -186,9 +186,9 @@ const blogArticles = [
     id: 'dry-needling-kinesitherapie-lyon',
     slug: 'dry-needling-kinesitherapie-lyon',
     title: 'Dry needling (puncture sèche) en kinésithérapie : ce que vous devez savoir',
-    subtitle: 'Le dry needling expliqué : mécanisme, preuves scientifiques, indications. Cabinet à Brignais, proche Lyon.',
+    subtitle: 'Le dry needling expliqué : mécanisme, preuves scientifiques, indications. Cabinets à Saint-Genis-Laval et Lyon 7.',
     metaTitle: 'Dry Needling kiné Lyon & Saint-Genis-Laval — Puncture sèche expliquée | KAIROS KINÉ',
-    metaDescription: 'Le dry needling en kinésithérapie : comment ça marche, preuves scientifiques, pour quelles douleurs. Kiné spécialisé à Brignais, proche Lyon et Saint-Genis-Laval.',
+    metaDescription: 'Le dry needling en kinésithérapie : comment ça marche, preuves scientifiques, pour quelles douleurs. Kiné spécialisé à Saint-Genis-Laval et Lyon 7.',
     metaKeywords: 'dry needling Lyon, puncture sèche kiné, dry needling kinésithérapeute Saint-Genis-Laval, trigger point kiné, dry needling Brignais',
     date: '2025-05-05',
     readTime: '8 min',
@@ -196,7 +196,7 @@ const blogArticles = [
     author: 'Fabrice PONSODA',
     tags: ['dry needling', 'puncture sèche', 'trigger point', 'Lyon', 'Brignais', 'Saint-Genis-Laval'],
     heroImage: 'https://images.pexels.com/photos/5473184/pexels-photo-5473184.jpeg?auto=compress&cs=tinysrgb&w=1200',
-    heroAlt: 'Dry needling puncture sèche — aiguille insérée dans le dos kiné spécialisé Lyon Brignais',
+    heroAlt: 'Dry needling puncture sèche — aiguille insérée dans le dos kiné spécialisé Lyon Saint-Genis-Laval',
     relatedArticles: ['douleur-trapeze-point-trigger-kine-lyon', 'therapie-manuelle-kinesitherapeute-lyon'],
     internalLinks: [
       { text: 'thérapie manuelle', url: '/blog/therapie-manuelle-kinesitherapeute-lyon' },
@@ -206,7 +206,7 @@ const blogArticles = [
     sections: [
       {
         type: 'intro',
-        content: 'Le **dry needling** (ou puncture sèche) est de plus en plus utilisé en kinésithérapie. Beaucoup le confondent avec l\'acupuncture. Cet article fait le point — preuves scientifiques à l\'appui — sur ce que c\'est, comment ça fonctionne, et pourquoi je l\'utilise au cabinet KAIROS KINÉ à Brignais.',
+        content: 'Le **dry needling** (ou puncture sèche) est de plus en plus utilisé en kinésithérapie. Beaucoup le confondent avec l\'acupuncture. Cet article fait le point — preuves scientifiques à l\'appui — sur ce que c\'est, comment ça fonctionne, et pourquoi je l\'utilise au cabinet KAIROS KINÉ à Saint-Genis-Laval et Lyon 7.',
       },
       { type: 'heading', level: 2, content: 'Qu\'est-ce que le dry needling ?' },
       {
@@ -221,7 +221,7 @@ const blogArticles = [
       {
         type: 'image',
         src: 'https://images.pexels.com/photos/5473180/pexels-photo-5473180.jpeg?auto=compress&cs=tinysrgb&w=800',
-        alt: 'Aiguille fine dry needling puncture sèche — kinésithérapeute spécialisé Lyon Brignais',
+        alt: 'Aiguille fine dry needling puncture sèche — kinésithérapeute spécialisé Lyon Saint-Genis-Laval',
         caption: 'Aiguille de dry needling — diamètre 0,25 mm, quasi indolore à l\'insertion',
       },
       { type: 'heading', level: 2, content: 'Dry needling vs acupuncture' },
@@ -367,7 +367,7 @@ const blogArticles = [
       },
       {
         type: 'paragraph',
-        content: 'C\'est le choix de KAIROS KINÉ à Brignais : 30 € de dépassement, 30 min par patient, [thérapie manuelle](/blog/therapie-manuelle-kinesitherapeute-lyon) et [dry needling](/blog/dry-needling-kinesitherapie-lyon) si indiqué, protocole de 3-5 séances.',
+        content: 'C\'est le choix de KAIROS KINÉ à Saint-Genis-Laval et Lyon 7 : 30 € de dépassement, 30 min par patient, [thérapie manuelle](/blog/therapie-manuelle-kinesitherapeute-lyon) et [dry needling](/blog/dry-needling-kinesitherapie-lyon) si indiqué, protocole de 3-5 séances.',
       },
       {
         type: 'evidence',
@@ -412,7 +412,7 @@ const blogArticles = [
     title: 'Mal de dos : que faire ? Le guide complet du kinésithérapeute',
     subtitle: 'Lombalgie aiguë, chronique, lumbago : causes, traitements efficaces et erreurs à éviter. Approche basée sur les preuves.',
     metaTitle: 'Mal de dos & lombalgie — Traitement kiné Lyon & Saint-Genis-Laval | KAIROS KINÉ',
-    metaDescription: 'Mal de dos, lombalgie, lumbago : que faire ? Causes, traitements kiné efficaces (thérapie manuelle, dry needling), erreurs à éviter. Kiné spécialisé Brignais, proche Lyon.',
+    metaDescription: 'Mal de dos, lombalgie, lumbago : que faire ? Causes, traitements kiné efficaces (thérapie manuelle, dry needling), erreurs à éviter. Kiné spécialisé à Saint-Genis-Laval et Lyon 7.',
     metaKeywords: 'mal de dos, lombalgie, lumbago, tour de rein, kiné mal de dos Lyon, traitement lombalgie Saint-Genis-Laval, kiné dos Brignais',
     date: '2025-05-22',
     readTime: '8 min',
@@ -420,7 +420,7 @@ const blogArticles = [
     author: 'Fabrice PONSODA',
     tags: ['lombalgie', 'mal de dos', 'lumbago', 'Lyon', 'Brignais', 'Saint-Genis-Laval'],
     heroImage: 'https://images.pexels.com/photos/4506109/pexels-photo-4506109.jpeg?auto=compress&cs=tinysrgb&w=1200',
-    heroAlt: 'Mal de dos lombalgie — kiné examinant le bas du dos d\'une patiente Lyon Brignais',
+    heroAlt: 'Mal de dos lombalgie — kiné examinant le bas du dos d\'une patiente Lyon Saint-Genis-Laval',
     relatedArticles: ['therapie-manuelle-kinesitherapeute-lyon', 'dry-needling-kinesitherapie-lyon'],
     internalLinks: [
       { text: 'thérapie manuelle', url: '/blog/therapie-manuelle-kinesitherapeute-lyon' },
@@ -437,7 +437,7 @@ const blogArticles = [
       ]},
       { type: 'evidence', title: 'Données épidémiologiques', content: '**Vos et al. (2012, Annals of Rheumatic Diseases)** — étude Global Burden of Disease : la lombalgie est la **1re cause de disability dans le monde** (sur 291 pathologies étudiées). En France, l\'Assurance Maladie rapporte **30 millions de journées d\'arrêt de travail/an** pour mal de dos (CNAM 2023). Coût annuel estimé : **4,5 milliards d\'euros**.' },
       { type: 'heading', level: 2, content: 'Ce qui fonctionne (et ce qui ne fonctionne pas)' },
-      { type: 'image', src: 'https://images.pexels.com/photos/5473186/pexels-photo-5473186.jpeg?auto=compress&cs=tinysrgb&w=800', alt: 'Traitement lombalgie kinésithérapie — mains du praticien sur le dos du patient Lyon Brignais', caption: 'Prise en charge manuelle de la lombalgie — mobilisation lombaire' },
+      { type: 'image', src: 'https://images.pexels.com/photos/5473186/pexels-photo-5473186.jpeg?auto=compress&cs=tinysrgb&w=800', alt: 'Traitement lombalgie kinésithérapie — mains du praticien sur le dos du patient Lyon Saint-Genis-Laval', caption: 'Prise en charge manuelle de la lombalgie — mobilisation lombaire' },
       { type: 'paragraph', content: 'Les recommandations internationales sont claires sur ce qui est efficace :' },
       { type: 'list', items: [
         '✅ **[Thérapie manuelle](/blog/therapie-manuelle-kinesitherapeute-lyon)** — recommandée en 1re ligne par le NICE (2016) et la HAS',
@@ -450,7 +450,7 @@ const blogArticles = [
       ]},
       { type: 'evidence', title: 'Thérapie manuelle et lombalgie', content: '**Coulter et al. (2018, Spine Journal)** — méta-analyse de 26 essais randomisés : la thérapie manuelle réduit significativement la douleur lombaire vs soins habituels. **Rubinstein et al. (2019, Cochrane)** confirment : la manipulation vertébrale produit des effets similaires aux traitements recommandés pour la lombalgie aiguë et chronique.' },
       { type: 'heading', level: 2, content: 'Mon approche pour le mal de dos' },
-      { type: 'paragraph', content: 'Au cabinet KAIROS KINÉ à Brignais, chaque patient lombalgique bénéficie d\'un **bilan de 30 minutes** : anamnèse, examen neurologique, tests de mobilité segmentaire. Le traitement combine [thérapie manuelle](/blog/therapie-manuelle-kinesitherapeute-lyon), [dry needling](/blog/dry-needling-kinesitherapie-lyon) si indiqué, et exercices ciblés. Protocole : **3 à 5 séances**. [Prendre rendez-vous →](/#brignais-booking)' },
+      { type: 'paragraph', content: 'Au cabinet KAIROS KINÉ à Saint-Genis-Laval et Lyon 7, chaque patient lombalgique bénéficie d\'un **bilan de 30 minutes** : anamnèse, examen neurologique, tests de mobilité segmentaire. Le traitement combine [thérapie manuelle](/blog/therapie-manuelle-kinesitherapeute-lyon), [dry needling](/blog/dry-needling-kinesitherapie-lyon) si indiqué, et exercices ciblés. Protocole : **3 à 5 séances**. [Prendre rendez-vous →](/#brignais-booking)' },
       { type: 'callout', icon: '⚠️', content: '**Quand consulter en urgence** : perte de sensibilité périnéale, troubles urinaires/fécaux (syndrome de la queue de cheval), perte de force progressive dans les jambes, fièvre + douleur dorsale. → Urgences immédiatement.' },
     ],
   },
@@ -461,7 +461,7 @@ const blogArticles = [
     title: 'Cervicalgie et torticolis : comment le kiné traite vos douleurs cervicales',
     subtitle: 'Douleur de nuque, raideur cervicale, torticolis : diagnostic, traitement par thérapie manuelle et dry needling.',
     metaTitle: 'Cervicalgie & torticolis — Traitement kiné Lyon | Thérapie manuelle | KAIROS KINÉ',
-    metaDescription: 'Douleur cervicale, torticolis, raideur de nuque : traitement kiné efficace par thérapie manuelle et dry needling. Cabinet spécialisé Brignais, proche Lyon et Saint-Genis-Laval.',
+    metaDescription: 'Douleur cervicale, torticolis, raideur de nuque : traitement kiné efficace par thérapie manuelle et dry needling. Cabinets spécialisés à Saint-Genis-Laval et Lyon 7.',
     metaKeywords: 'cervicalgie, torticolis, douleur nuque, kiné cervicales Lyon, traitement torticolis Saint-Genis-Laval, douleur cou Brignais, raideur cervicale kiné',
     date: '2025-05-25',
     readTime: '7 min',
@@ -469,7 +469,7 @@ const blogArticles = [
     author: 'Fabrice PONSODA',
     tags: ['cervicalgie', 'torticolis', 'douleur nuque', 'Lyon', 'Brignais'],
     heroImage: 'https://images.pexels.com/photos/3764568/pexels-photo-3764568.jpeg?auto=compress&cs=tinysrgb&w=1200',
-    heroAlt: 'Cervicalgie torticolis — massage cervical patiente allongée kiné Lyon Brignais',
+    heroAlt: 'Cervicalgie torticolis — massage cervical patiente allongée kiné Lyon Saint-Genis-Laval',
     relatedArticles: ['nevralgie-cervico-brachiale-ncb-kine-lyon', 'douleur-trapeze-point-trigger-kine-lyon'],
     internalLinks: [
       { text: 'thérapie manuelle', url: '/blog/therapie-manuelle-kinesitherapeute-lyon' },
@@ -498,7 +498,7 @@ const blogArticles = [
       ]},
       { type: 'evidence', title: 'Efficacité prouvée', content: '**Dunning et al. (2012, JOSPT)** : réduction de douleur de **53 %** après manipulation cervicale + thoracique. **Gross et al. (2015, Cochrane)** : manipulation + exercice = résultats supérieurs à l\'exercice seul. **Cerezo-Téllez et al. (2016, JOSPT)** : le dry needling du trapèze supérieur réduit significativement la douleur cervicale et améliore la mobilité vs placebo.' },
       { type: 'heading', level: 2, content: 'Combien de séances pour une cervicalgie ?' },
-      { type: 'paragraph', content: 'Au cabinet KAIROS KINÉ à Brignais : **3 à 6 séances** en moyenne pour une cervicalgie. Le torticolis aigu se résout souvent en **1 à 3 séances**. Chaque séance : 30 min individuelles, [thérapie manuelle](/blog/therapie-manuelle-kinesitherapeute-lyon), [dry needling](/blog/dry-needling-kinesitherapie-lyon) si indiqué. [Tarifs et dépassement →](/blog/depassement-honoraires-kinesitherapeute-lyon) | [Prendre rendez-vous →](/#brignais-booking)' },
+      { type: 'paragraph', content: 'Au cabinet KAIROS KINÉ à Saint-Genis-Laval et Lyon 7 : **3 à 6 séances** en moyenne pour une cervicalgie. Le torticolis aigu se résout souvent en **1 à 3 séances**. Chaque séance : 30 min individuelles, [thérapie manuelle](/blog/therapie-manuelle-kinesitherapeute-lyon), [dry needling](/blog/dry-needling-kinesitherapie-lyon) si indiqué. [Tarifs et dépassement →](/blog/depassement-honoraires-kinesitherapeute-lyon) | [Prendre rendez-vous →](/#brignais-booking)' },
     ],
   },
 
@@ -508,7 +508,7 @@ const blogArticles = [
     title: 'Kiné ou ostéopathe : quelle différence ? Comment choisir',
     subtitle: 'Formation, techniques, remboursement, résultats : comparaison objective entre kinésithérapeute et ostéopathe.',
     metaTitle: 'Kiné ou ostéopathe — Quelle différence ? Comment choisir | KAIROS KINÉ Lyon',
-    metaDescription: 'Kiné ou ostéopathe : quelle est la différence ? Formation, remboursement, techniques. Guide objectif pour choisir. Kiné spécialisé thérapie manuelle à Brignais, proche Lyon.',
+    metaDescription: 'Kiné ou ostéopathe : quelle est la différence ? Formation, remboursement, techniques. Guide objectif pour choisir. Kiné spécialisé thérapie manuelle à Saint-Genis-Laval et Lyon 7.',
     metaKeywords: 'kiné ou ostéopathe, différence kiné ostéo, ostéopathe ou kinésithérapeute, kiné thérapie manuelle Lyon, ostéo vs kiné',
     date: '2025-05-28',
     readTime: '7 min',
@@ -536,7 +536,7 @@ const blogArticles = [
       ], conclusion: 'Avec un kiné conventionné, même avec un [dépassement d\'honoraires](/blog/depassement-honoraires-kinesitherapeute-lyon), le reste à charge est **significativement inférieur** à celui d\'un ostéopathe.' },
       { type: 'heading', level: 2, content: 'Techniques : plus de similitudes qu\'on ne croit' },
       { type: 'paragraph', content: 'Un kinésithérapeute formé en [thérapie manuelle](/blog/therapie-manuelle-kinesitherapeute-lyon) utilise **les mêmes techniques** qu\'un ostéopathe : mobilisations, manipulations HVLA, travail des tissus mous. La différence : le kiné peut aussi utiliser le [dry needling](/blog/dry-needling-kinesitherapie-lyon), l\'exercice thérapeutique, et l\'électrothérapie.' },
-      { type: 'image', src: 'https://images.pexels.com/photos/5473182/pexels-photo-5473182.jpeg?auto=compress&cs=tinysrgb&w=800', alt: 'Thérapie manuelle manipulation épaule — kinésithérapeute mains sur épaule patient Lyon Brignais', caption: 'Le kiné formé en thérapie manuelle utilise les mêmes techniques que l\'ostéopathe' },
+      { type: 'image', src: 'https://images.pexels.com/photos/5473182/pexels-photo-5473182.jpeg?auto=compress&cs=tinysrgb&w=800', alt: 'Thérapie manuelle manipulation épaule — kinésithérapeute mains sur épaule patient Lyon Saint-Genis-Laval', caption: 'Le kiné formé en thérapie manuelle utilise les mêmes techniques que l\'ostéopathe' },
       { type: 'evidence', title: 'Ce que dit la science', content: '**Menke (2014, Journal of Bodywork and Movement Therapies)** : aucune différence significative de résultats entre manipulation ostéopathique et kinésithérapique pour la lombalgie. **UK BEAM Trial (2004, BMJ)** — essai sur 1 334 patients : manipulation vertébrale + exercice = meilleurs résultats que manipulation seule. C\'est exactement l\'approche d\'un kiné en thérapie manuelle : combiner la main et le mouvement.' },
       { type: 'heading', level: 2, content: 'Quand aller chez le kiné plutôt que chez l\'ostéo ?' },
       { type: 'list', items: [
@@ -557,7 +557,7 @@ const blogArticles = [
     title: 'Sciatique : traitement kiné efficace sans médicaments',
     subtitle: 'Douleur sciatique, cruralgie : causes, traitement par thérapie manuelle et dry needling, pronostic. Guide complet.',
     metaTitle: 'Sciatique — Traitement kiné Lyon & Saint-Genis-Laval | Sans médicaments | KAIROS KINÉ',
-    metaDescription: 'Sciatique : traitement kiné efficace par thérapie manuelle et dry needling. Causes, durée, exercices. Cabinet spécialisé Brignais, proche Lyon et Saint-Genis-Laval.',
+    metaDescription: 'Sciatique : traitement kiné efficace par thérapie manuelle et dry needling. Causes, durée, exercices. Cabinets spécialisés à Saint-Genis-Laval et Lyon 7.',
     metaKeywords: 'sciatique, traitement sciatique kiné, sciatique Lyon, cruralgie kiné, nerf sciatique, sciatalgie, douleur jambe kiné Brignais, sciatique Saint-Genis-Laval',
     date: '2025-06-01',
     readTime: '8 min',
@@ -565,7 +565,7 @@ const blogArticles = [
     author: 'Fabrice PONSODA',
     tags: ['sciatique', 'cruralgie', 'nerf sciatique', 'Lyon', 'Brignais', 'Saint-Genis-Laval'],
     heroImage: 'https://images.pexels.com/photos/5473177/pexels-photo-5473177.jpeg?auto=compress&cs=tinysrgb&w=1200',
-    heroAlt: 'Sciatique douleur jambe — kiné traitant la jambe d\'un patient Lyon Brignais',
+    heroAlt: 'Sciatique douleur jambe — kiné traitant la jambe d\'un patient Lyon Saint-Genis-Laval',
     relatedArticles: ['sciatalgie-vs-sciatique-douleur-projetee-kine-lyon', 'therapie-manuelle-kinesitherapeute-lyon'],
     internalLinks: [
       { text: 'thérapie manuelle', url: '/blog/therapie-manuelle-kinesitherapeute-lyon' },
@@ -576,7 +576,7 @@ const blogArticles = [
       { type: 'intro', content: 'La **sciatique** — cette douleur qui descend dans la fesse et la jambe — touche environ **5 à 10 % de la population** à un moment donné. C\'est une des douleurs les plus invalidantes qui existent. Bonne nouvelle : dans la grande majorité des cas, elle se traite **sans chirurgie et sans médicaments**, par la kinésithérapie.' },
       { type: 'heading', level: 2, content: 'Qu\'est-ce qu\'une sciatique ?' },
       { type: 'paragraph', content: 'La sciatique est une **irritation du nerf sciatique**, le plus long nerf du corps (de la fesse au pied). La douleur suit un trajet caractéristique : fesse → arrière de la cuisse → mollet → pied. La cause la plus fréquente est une **hernie discale** lombaire (L4-L5 ou L5-S1) qui comprime la racine nerveuse.' },
-      { type: 'image', src: 'https://images.pexels.com/photos/4506109/pexels-photo-4506109.jpeg?auto=compress&cs=tinysrgb&w=800', alt: 'Douleur sciatique lombalgie — kiné examinant le bas du dos d\'une patiente Lyon Brignais', caption: 'La sciatique : douleur irradiant de la fesse jusqu\'au pied' },
+      { type: 'image', src: 'https://images.pexels.com/photos/4506109/pexels-photo-4506109.jpeg?auto=compress&cs=tinysrgb&w=800', alt: 'Douleur sciatique lombalgie — kiné examinant le bas du dos d\'une patiente Lyon Saint-Genis-Laval', caption: 'La sciatique : douleur irradiant de la fesse jusqu\'au pied' },
       { type: 'evidence', title: 'Pronostic favorable', content: '**Vroomen et al. (2000, BMJ)** — étude prospective : **75 % des sciatiques discales se résorbent spontanément en 12 semaines**. La kinésithérapie accélère significativement cette récupération. **Fernandez et al. (2015, Cochrane)** : la thérapie manuelle + exercice réduit la douleur et améliore la fonction vs repos seul. Seulement **5 à 10 %** des patients nécessitent une intervention chirurgicale.' },
       { type: 'heading', level: 2, content: 'Traitement kiné de la sciatique' },
       { type: 'list', items: [
@@ -594,7 +594,7 @@ const blogArticles = [
         '**Sciatique chronique** (> 3 mois) : prise en charge plus longue, possible réorientation vers spécialiste',
       ]},
       { type: 'callout', icon: '🚨', content: '**Urgence chirurgicale** : si vous perdez la force dans le pied (pied tombant), si vous avez des troubles sphinctériens (urinaires/fécaux), ou une anesthésie du périnée → urgences immédiatement. Ce sont les signes d\'un **syndrome de la queue de cheval**.' },
-      { type: 'paragraph', content: 'Au cabinet KAIROS KINÉ à Brignais (10 min de Lyon et Saint-Genis-Laval), la sciatique est une des pathologies que je traite le plus fréquemment. [Thérapie manuelle](/blog/therapie-manuelle-kinesitherapeute-lyon) + [dry needling](/blog/dry-needling-kinesitherapie-lyon) + exercices ciblés. [Tarifs →](/blog/depassement-honoraires-kinesitherapeute-lyon) | [Prendre rendez-vous →](/#brignais-booking)' },
+      { type: 'paragraph', content: 'Au cabinet KAIROS KINÉ à Saint-Genis-Laval et Lyon 7, la sciatique est une des pathologies que je traite le plus fréquemment. [Thérapie manuelle](/blog/therapie-manuelle-kinesitherapeute-lyon) + [dry needling](/blog/dry-needling-kinesitherapie-lyon) + exercices ciblés. [Tarifs →](/blog/depassement-honoraires-kinesitherapeute-lyon) | [Prendre rendez-vous →](/#brignais-booking)' },
     ],
   },
 
@@ -604,7 +604,7 @@ const blogArticles = [
     title: 'Point dans le trapèze : pourquoi cette douleur et comment s\'en débarrasser',
     subtitle: 'Nœud musculaire, contracture, point trigger du trapèze : mécanismes, causes et traitements efficaces par dry needling et thérapie manuelle.',
     metaTitle: 'Douleur trapèze & point trigger — Traitement kiné Lyon | Dry needling | KAIROS KINÉ',
-    metaDescription: 'Point dans le trapèze, nœud musculaire, contracture : pourquoi cette douleur ? Traitement par dry needling et thérapie manuelle. Kiné spécialisé Brignais, proche Lyon.',
+    metaDescription: 'Point dans le trapèze, nœud musculaire, contracture : pourquoi cette douleur ? Traitement par dry needling et thérapie manuelle. Kiné spécialisé à Saint-Genis-Laval et Lyon 7.',
     metaKeywords: 'douleur trapèze, point dans le trapèze, noeud musculaire trapèze, contracture trapèze, point trigger trapèze, kiné trapèze Lyon, dry needling trapèze Brignais',
     date: '2025-06-05',
     readTime: '8 min',
@@ -612,7 +612,7 @@ const blogArticles = [
     author: 'Fabrice PONSODA',
     tags: ['trapèze', 'point trigger', 'contracture', 'dry needling', 'Lyon', 'Brignais'],
     heroImage: 'https://images.pexels.com/photos/4506105/pexels-photo-4506105.jpeg?auto=compress&cs=tinysrgb&w=1200',
-    heroAlt: 'Douleur trapèze point trigger — femme se tenant la nuque et l\'épaule kiné Lyon Brignais',
+    heroAlt: 'Douleur trapèze point trigger — femme se tenant la nuque et l\'épaule kiné Lyon Saint-Genis-Laval',
     relatedArticles: ['dry-needling-kinesitherapie-lyon', 'cervicalgie-torticolis-kine-lyon'],
     internalLinks: [
       { text: 'dry needling', url: '/blog/dry-needling-kinesitherapie-lyon' },
@@ -646,7 +646,7 @@ const blogArticles = [
         '**Point trigger chronique** (> 3 mois, récidivant) : **4 à 6 séances** + correction posturale + exercices',
         '**Céphalées associées** : amélioration dès la 1re séance dans 70 % des cas',
       ]},
-      { type: 'callout', icon: '💡', content: 'Au cabinet KAIROS KINÉ à Brignais (10 min de Lyon), le traitement du "point dans le trapèze" combine [dry needling](/blog/dry-needling-kinesitherapie-lyon) + [thérapie manuelle](/blog/therapie-manuelle-kinesitherapeute-lyon) cervico-thoracique + exercices de posture. 30 min individuelles. [Tarifs →](/blog/depassement-honoraires-kinesitherapeute-lyon) | [Prendre rendez-vous →](/#brignais-booking)' },
+      { type: 'callout', icon: '💡', content: 'Au cabinet KAIROS KINÉ à Saint-Genis-Laval et Lyon 7, le traitement du "point dans le trapèze" combine [dry needling](/blog/dry-needling-kinesitherapie-lyon) + [thérapie manuelle](/blog/therapie-manuelle-kinesitherapeute-lyon) cervico-thoracique + exercices de posture. 30 min individuelles. [Tarifs →](/blog/depassement-honoraires-kinesitherapeute-lyon) | [Prendre rendez-vous →](/#brignais-booking)' },
     ],
   },
 
@@ -656,7 +656,7 @@ const blogArticles = [
     title: 'Névralgie cervico-brachiale (NCB) : traitement kiné complet',
     subtitle: 'Douleur du cou irradiant dans le bras : causes, diagnostic, traitement par thérapie manuelle et mobilisation neurale.',
     metaTitle: 'NCB névralgie cervico-brachiale — Traitement kiné Lyon | KAIROS KINÉ',
-    metaDescription: 'Névralgie cervico-brachiale (NCB) : douleur cou + bras. Causes, traitement kiné par thérapie manuelle, mobilisation neurale, dry needling. Cabinet Brignais, proche Lyon.',
+    metaDescription: 'Névralgie cervico-brachiale (NCB) : douleur cou + bras. Causes, traitement kiné par thérapie manuelle, mobilisation neurale, dry needling. Cabinets à Saint-Genis-Laval et Lyon 7.',
     metaKeywords: 'NCB, névralgie cervico-brachiale, douleur bras cou, radiculopathie cervicale, kiné NCB Lyon, traitement NCB Saint-Genis-Laval, nerf coincé cou Brignais',
     date: '2025-06-08',
     readTime: '9 min',
@@ -683,7 +683,7 @@ const blogArticles = [
         '**C7** — douleur majeur, faiblesse du triceps. 2e plus fréquente',
         '**C8** — douleur annulaire + auriculaire, faiblesse de la prise',
       ]},
-      { type: 'image', src: 'https://images.pexels.com/photos/4506108/pexels-photo-4506108.jpeg?auto=compress&cs=tinysrgb&w=800', alt: 'NCB douleur cervicale bras — femme se tenant la nuque douleur cervico-brachiale kiné Lyon Brignais', caption: 'La NCB : douleur irradiant du cou vers le bras, suivant le trajet du nerf comprimé' },
+      { type: 'image', src: 'https://images.pexels.com/photos/4506108/pexels-photo-4506108.jpeg?auto=compress&cs=tinysrgb&w=800', alt: 'NCB douleur cervicale bras — femme se tenant la nuque douleur cervico-brachiale kiné Lyon Saint-Genis-Laval', caption: 'La NCB : douleur irradiant du cou vers le bras, suivant le trajet du nerf comprimé' },
       { type: 'evidence', title: 'Pronostic et histoire naturelle', content: '**Radhakrishnan et al. (1994, Brain)** — étude épidémiologique de référence (Rochester, Minnesota, 25 ans de suivi) : incidence de la radiculopathie cervicale = **83 pour 100 000** personnes/an. Pic entre 50-54 ans. **Kuijper et al. (2009, BMJ)** — **RCT** sur 205 patients avec radiculopathie cervicale : **83 % de résolution complète à 6 mois** avec traitement conservateur (repos + col cervical + kiné). Seuls **6 %** des patients nécessitent une chirurgie à 12 mois. C\'est l\'étude de référence pour le pronostic — **design RCT, BMJ (IF 93.6)**.' },
       { type: 'heading', level: 2, content: 'Traitement kiné de la NCB' },
       { type: 'paragraph', content: 'La kinésithérapie est le traitement de **première intention** recommandé pour la NCB. Au cabinet KAIROS KINÉ, l\'approche combine 4 axes :' },
@@ -704,7 +704,7 @@ const blogArticles = [
         '**NCB chronique** (> 3 mois) : évaluation à 6 séances ; si < 30 % d\'amélioration → imagerie (IRM cervicale) et avis neurochirurgical',
       ]},
       { type: 'callout', icon: '⚠️', content: '**Drapeaux rouges NCB** : perte de force progressive dans la main, troubles de la marche (myélopathie), perte de dextérité fine (boutonner une chemise), douleur bilatérale + troubles sphinctériens → consultation urgente (IRM + neurochirurgien).' },
-      { type: 'paragraph', content: 'Au cabinet KAIROS KINÉ à Brignais (10 min de Lyon et Saint-Genis-Laval), la NCB est une des pathologies que je traite régulièrement avec d\'excellents résultats. [Thérapie manuelle](/blog/therapie-manuelle-kinesitherapeute-lyon) + mobilisation neurale + [dry needling](/blog/dry-needling-kinesitherapie-lyon) des points trigger associés. [Tarifs →](/blog/depassement-honoraires-kinesitherapeute-lyon) | [Prendre rendez-vous →](/#brignais-booking)' },
+      { type: 'paragraph', content: 'Au cabinet KAIROS KINÉ à Saint-Genis-Laval et Lyon 7, la NCB est une des pathologies que je traite régulièrement avec d\'excellents résultats. [Thérapie manuelle](/blog/therapie-manuelle-kinesitherapeute-lyon) + mobilisation neurale + [dry needling](/blog/dry-needling-kinesitherapie-lyon) des points trigger associés. [Tarifs →](/blog/depassement-honoraires-kinesitherapeute-lyon) | [Prendre rendez-vous →](/#brignais-booking)' },
     ],
   },
 
@@ -714,7 +714,7 @@ const blogArticles = [
     title: 'Tendinopathie du supra-épineux : traitement kiné complet de la douleur d\'épaule',
     subtitle: 'Conflit sous-acromial, tendinite de la coiffe : causes, diagnostic différentiel avec la NCB, et traitement par thérapie manuelle, dry needling et exercices.',
     metaTitle: 'Tendinopathie supra-épineux — Traitement kiné épaule Lyon | KAIROS KINÉ',
-    metaDescription: 'Tendinopathie du supra-épineux, conflit sous-acromial, tendinite coiffe des rotateurs : traitement kiné par thérapie manuelle, dry needling et exercices. Cabinet Brignais, proche Lyon.',
+    metaDescription: 'Tendinopathie du supra-épineux, conflit sous-acromial, tendinite coiffe des rotateurs : traitement kiné par thérapie manuelle, dry needling et exercices. Cabinets à Saint-Genis-Laval et Lyon 7.',
     metaKeywords: 'tendinopathie supra-épineux, tendinite épaule, conflit sous-acromial, coiffe des rotateurs, kiné épaule Lyon, douleur épaule Brignais, tendinite supra-épineux kiné Saint-Genis-Laval',
     date: '2025-06-12',
     readTime: '10 min',
@@ -722,7 +722,7 @@ const blogArticles = [
     author: 'Fabrice PONSODA',
     tags: ['tendinopathie', 'supra-épineux', 'épaule', 'coiffe des rotateurs', 'Lyon', 'Brignais'],
     heroImage: 'https://images.pexels.com/photos/5473182/pexels-photo-5473182.jpeg?auto=compress&cs=tinysrgb&w=1200',
-    heroAlt: 'Tendinopathie supra-épineux douleur épaule — traitement kinésithérapie thérapie manuelle Lyon Brignais',
+    heroAlt: 'Tendinopathie supra-épineux douleur épaule — traitement kinésithérapie thérapie manuelle Lyon Saint-Genis-Laval',
     relatedArticles: ['nevralgie-cervico-brachiale-ncb-kine-lyon', 'douleur-trapeze-point-trigger-kine-lyon'],
     internalLinks: [
       { text: 'NCB', url: '/blog/nevralgie-cervico-brachiale-ncb-kine-lyon' },
@@ -784,7 +784,7 @@ const blogArticles = [
         '**Tendinopathie dysréparative** (2-6 mois) : **6 à 10 séances**',
         '**Tendinopathie dégénérative / rupture partielle** : **8 à 12 séances** + programme d\'auto-rééducation long terme',
       ]},
-      { type: 'callout', icon: '💡', content: 'Au cabinet KAIROS KINÉ à Brignais (10 min de Lyon et Saint-Genis-Laval), la tendinopathie du supra-épineux est traitée par une approche **multimodale** : [thérapie manuelle](/blog/therapie-manuelle-kinesitherapeute-lyon) + [dry needling](/blog/dry-needling-kinesitherapie-lyon) + exercices progressifs. 30 min individuelles. [Tarifs →](/blog/depassement-honoraires-kinesitherapeute-lyon) | [Prendre rendez-vous →](/#brignais-booking)' },
+      { type: 'callout', icon: '💡', content: 'Au cabinet KAIROS KINÉ à Saint-Genis-Laval et Lyon 7, la tendinopathie du supra-épineux est traitée par une approche **multimodale** : [thérapie manuelle](/blog/therapie-manuelle-kinesitherapeute-lyon) + [dry needling](/blog/dry-needling-kinesitherapie-lyon) + exercices progressifs. 30 min individuelles. [Tarifs →](/blog/depassement-honoraires-kinesitherapeute-lyon) | [Prendre rendez-vous →](/#brignais-booking)' },
     ],
   },
 
@@ -794,7 +794,7 @@ const blogArticles = [
     title: 'Sciatalgie vs sciatique : pourquoi votre douleur de fesse n\'est pas toujours un nerf coincé',
     subtitle: 'Sciatique vraie ou douleur projetée ? Les différentes origines d\'une douleur dans la fesse et la jambe : lombaire, musculaire, articulaire.',
     metaTitle: 'Sciatalgie vs sciatique — Douleur fesse & jambe : origines et traitement kiné Lyon | KAIROS KINÉ',
-    metaDescription: 'Sciatalgie ou sciatique ? Douleur projetée, syndrome piriforme, point trigger fessier : toutes les causes de douleur fesse-jambe. Traitement kiné Brignais, proche Lyon.',
+    metaDescription: 'Sciatalgie ou sciatique ? Douleur projetée, syndrome piriforme, point trigger fessier : toutes les causes de douleur fesse-jambe. Traitement kiné à Saint-Genis-Laval et Lyon 7.',
     metaKeywords: 'sciatalgie, sciatique, douleur fesse, douleur projetée, syndrome piriforme, fausse sciatique, point trigger fessier, kiné sciatalgie Lyon, douleur jambe Brignais',
     date: '2025-06-15',
     readTime: '10 min',
@@ -802,7 +802,7 @@ const blogArticles = [
     author: 'Fabrice PONSODA',
     tags: ['sciatalgie', 'sciatique', 'douleur projetée', 'piriforme', 'Lyon', 'Brignais'],
     heroImage: 'https://images.pexels.com/photos/4506109/pexels-photo-4506109.jpeg?auto=compress&cs=tinysrgb&w=1200',
-    heroAlt: 'Sciatalgie douleur fesse — kiné examinant le bas du dos douleur projetée Lyon Brignais',
+    heroAlt: 'Sciatalgie douleur fesse — kiné examinant le bas du dos douleur projetée Lyon Saint-Genis-Laval',
     relatedArticles: ['sciatique-traitement-kine-lyon', 'douleur-trapeze-point-trigger-kine-lyon'],
     internalLinks: [
       { text: 'sciatique', url: '/blog/sciatique-traitement-kine-lyon' },
@@ -827,7 +827,7 @@ const blogArticles = [
 
       { type: 'heading', level: 3, content: '1. Le syndrome du piriforme (la "fausse sciatique")' },
       { type: 'paragraph', content: 'Le **piriforme** est un petit muscle profond de la fesse. Le nerf sciatique passe juste en dessous (et parfois à travers). Quand le piriforme est contracté ou hypertrophié, il peut **irriter le nerf sciatique** sans qu\'il y ait de problème au niveau lombaire.' },
-      { type: 'image', src: 'https://images.pexels.com/photos/5473177/pexels-photo-5473177.jpeg?auto=compress&cs=tinysrgb&w=800', alt: 'Syndrome piriforme fausse sciatique — kiné traitant la jambe et la hanche d\'un patient Lyon Brignais', caption: 'Le syndrome du piriforme : le muscle piriforme comprime le nerf sciatique dans la fesse' },
+      { type: 'image', src: 'https://images.pexels.com/photos/5473177/pexels-photo-5473177.jpeg?auto=compress&cs=tinysrgb&w=800', alt: 'Syndrome piriforme fausse sciatique — kiné traitant la jambe et la hanche d\'un patient Lyon Saint-Genis-Laval', caption: 'Le syndrome du piriforme : le muscle piriforme comprime le nerf sciatique dans la fesse' },
       { type: 'evidence', title: 'Syndrome du piriforme — données cliniques', content: '**Hopayian et al. (2010, European Spine Journal)** — **revue systématique** de 55 études : le syndrome du piriforme représente **6 à 8 %** de toutes les lombosciatiques. Critères diagnostiques : douleur fessière profonde, reproduction de la douleur par la rotation interne de hanche (test FAIR), absence de signes lombaires. **Boyajian-O\'Neill et al. (2008, Journal of the American Osteopathic Association)** : le syndrome du piriforme est **3 fois plus fréquent chez les femmes** (ratio 6:1), probablement lié à la biomécanique du bassin plus large.' },
 
       { type: 'heading', level: 3, content: '2. Les points trigger du moyen fessier et du piriforme' },
@@ -874,7 +874,7 @@ const blogArticles = [
       { type: 'paragraph', content: 'Beaucoup de patients arrivent avec une IRM montrant une "protrusion discale" ou un "bombement discal". Mais attention : **des anomalies discales sont présentes chez 50 à 70 % des personnes SANS aucune douleur**.' },
       { type: 'evidence', title: 'Anomalies IRM chez les asymptomatiques', content: '**Brinjikji et al. (2015, AJNR American Journal of Neuroradiology)** — **méta-analyse** de 33 études, 3 110 sujets asymptomatiques : à 40 ans, **50 % ont une dégénérescence discale**, **33 % un bombement discal**, et **20 % une protrusion** — **sans aucune douleur**. Conclusion : une IRM "anormale" ne signifie pas que le disque est la cause de votre douleur. Le diagnostic clinique reste prioritaire.' },
 
-      { type: 'paragraph', content: 'Au cabinet KAIROS KINÉ à Brignais, chaque patient "sciatique" bénéficie d\'un bilan complet de 30 minutes pour identifier la vraie source : [radiculopathie discale](/blog/sciatique-traitement-kine-lyon), piriforme, trigger points, sacro-iliaque ou facettes. Le traitement est ciblé dès la 1re séance. [Thérapie manuelle](/blog/therapie-manuelle-kinesitherapeute-lyon) + [dry needling](/blog/dry-needling-kinesitherapie-lyon). [Tarifs →](/blog/depassement-honoraires-kinesitherapeute-lyon) | [Prendre rendez-vous →](/#brignais-booking)' },
+      { type: 'paragraph', content: 'Au cabinet KAIROS KINÉ à Saint-Genis-Laval et Lyon 7, chaque patient "sciatique" bénéficie d\'un bilan complet de 30 minutes pour identifier la vraie source : [radiculopathie discale](/blog/sciatique-traitement-kine-lyon), piriforme, trigger points, sacro-iliaque ou facettes. Le traitement est ciblé dès la 1re séance. [Thérapie manuelle](/blog/therapie-manuelle-kinesitherapeute-lyon) + [dry needling](/blog/dry-needling-kinesitherapie-lyon). [Tarifs →](/blog/depassement-honoraires-kinesitherapeute-lyon) | [Prendre rendez-vous →](/#brignais-booking)' },
     ],
   },
 ];

@@ -13,7 +13,7 @@ const Breadcrumbs = ({ items }) => {
     "@type": "ListItem",
     "position": index + 1,
     "name": item.label,
-    ...(item.to ? { "item": `https://www.kairoskine.fr${item.to}` } : {}),
+    ...(item.to ? { "item": `https://kairoskine.fr${item.to}` } : {}),
   }));
 
   return (

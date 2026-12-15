@@ -108,6 +108,12 @@ const Footer = () => {
             © {new Date().getFullYear()} KAIROS KINÉ. Tous droits réservés.
           </p>
           <div className="flex gap-6 flex-wrap justify-center">
+            <Link to="/dry-needling-lyon" className="text-white/25 hover:text-gold text-xs transition-colors duration-300 tracking-wider inline-block py-2 -my-2">
+              Dry needling Lyon 7
+            </Link>
+            <Link to="/dry-needling-saint-genis-laval" className="text-white/25 hover:text-gold text-xs transition-colors duration-300 tracking-wider inline-block py-2 -my-2">
+              Dry needling Saint-Genis-Laval
+            </Link>
             <Link to="/entreprises" className="text-gold/40 hover:text-gold text-xs transition-colors duration-300 tracking-wider font-medium">
               Entreprises
             </Link>

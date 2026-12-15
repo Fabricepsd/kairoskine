@@ -7,3 +7,4 @@ dist
 kairos_kine_deploy.zip
 *.zip
 .claude
+dist-server

@@ -1,10 +1,16 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
+import { Helmet } from 'react-helmet';
 import { ArrowLeft, Home } from 'lucide-react';
 
 const NotFoundPage = () => {
   return (
+    <>
+    <Helmet>
+      <title>Page introuvable — KAIROS KINÉ</title>
+      <meta name="robots" content="noindex, follow" />
+    </Helmet>
     <section className="min-h-screen flex items-center justify-center bg-deep-black relative overflow-hidden">
       {/* Background effects */}
       <div className="absolute top-1/4 right-[20%] w-[400px] h-[400px] rounded-full bg-gold/5 blur-[120px] pointer-events-none" />
@@ -50,6 +56,7 @@ const NotFoundPage = () => {
         </motion.div>
       </div>
     </section>
+    </>
   );
 };
 

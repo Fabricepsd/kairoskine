@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
 
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -10,6 +10,7 @@ import EntreprisesPage from '@/pages/EntreprisesPage';
 import LegalNotices from '@/components/LegalNotices';
 import PrivacyPolicy from '@/components/PrivacyPolicy';
 import NotFoundPage from '@/pages/NotFoundPage';
+import DryNeedlingLocationPage from '@/pages/DryNeedlingLocationPage';
 import { Toaster } from '@/components/ui/toaster';
 import CookieConsent from '@/components/CookieConsent';
 
@@ -25,7 +26,7 @@ const ScrollToTop = () => {
 
 function App() {
   return (
-    <BrowserRouter>
+    <>
       <ScrollToTop />
       <div className="min-h-screen flex flex-col bg-deep-black text-off-white">
         <Header />
@@ -33,7 +34,9 @@ function App() {
         <main className="flex-grow">
           <Routes>
             <Route path="/" element={<BrignaisPage />} />
-            <Route path="/brignais" element={<BrignaisPage />} />
+            <Route path="/brignais" element={<Navigate to="/" replace />} />
+            <Route path="/dry-needling-saint-genis-laval" element={<DryNeedlingLocationPage slug="saint-genis-laval" />} />
+            <Route path="/dry-needling-lyon" element={<DryNeedlingLocationPage slug="lyon" />} />
             <Route path="/blog" element={<BlogPage />} />
             <Route path="/blog/:slug" element={<BlogArticlePage />} />
             <Route path="/entreprises" element={<EntreprisesPage />} />
@@ -48,7 +51,7 @@ function App() {
         <Toaster />
         <CookieConsent />
       </div>
-    </BrowserRouter>
+    </>
   );
 }
 
