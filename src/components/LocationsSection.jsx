@@ -2,6 +2,11 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { NAP, LOCATIONS } from '@/config/nap';
 
+const MANUAL_PATH = {
+  'saint-genis-laval': '/therapie-manuelle-saint-genis-laval',
+  'lyon-7': '/therapie-manuelle-lyon',
+};
+
 const cards = [
   {
     loc: LOCATIONS.saintGenis,
@@ -41,6 +46,9 @@ const LocationsSection = () => (
               <Link to={loc.path} className="text-gold hover:text-gold-light transition-colors duration-300 font-medium">
                 Dry needling {loc.shortName} →
               </Link>
+              <Link to={MANUAL_PATH[loc.key]} className="text-gold hover:text-gold-light transition-colors duration-300 font-medium">
+                Thérapie manuelle {loc.shortName} →
+              </Link>
               <a
                 href={NAP.doctolibUrl}
                 target="_blank"
@@ -53,6 +61,12 @@ const LocationsSection = () => (
           </article>
         ))}
       </div>
+
+      <p className="text-center text-off-white/50 text-sm font-light mt-8">
+        <Link to="/pathologies-traitees" className="text-gold hover:text-gold-light transition-colors duration-300">
+          Voir toutes les douleurs prises en charge →
+        </Link>
+      </p>
     </div>
   </section>
 );
