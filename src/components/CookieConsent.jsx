@@ -9,9 +9,22 @@ const CookieConsent = () => {
   useEffect(() => {
     const consent = localStorage.getItem(CONSENT_KEY);
     if (!consent) {
-      // Show banner after 1.5s delay (less intrusive)
-      const timer = setTimeout(() => setVisible(true), 1500);
-      return () => clearTimeout(timer);
+      // Bannière affichée à la première interaction (ou après 12 s) : le
+      // consentement analytics reste refusé par défaut, et la bannière ne
+      // gêne plus l'affichage initial (LCP).
+      let done = false;
+      const show = () => {
+        if (done) return;
+        done = true;
+        setVisible(true);
+      };
+      const events = ['scroll', 'pointerdown', 'keydown', 'touchstart'];
+      events.forEach((e) => window.addEventListener(e, show, { once: true, passive: true }));
+      const timer = setTimeout(show, 12000);
+      return () => {
+        clearTimeout(timer);
+        events.forEach((e) => window.removeEventListener(e, show));
+      };
     } else if (consent === 'accepted') {
       enableAnalytics();
     }
