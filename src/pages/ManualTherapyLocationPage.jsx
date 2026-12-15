@@ -2,6 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
 import { NAP, LOCATIONS } from '@/config/nap';
+import { PageHero, Section, SectionHeading, Card, Dot, Steps, Faq, RelatedLinks, PrimaryButton, SecondaryButton } from '@/components/ui/PageParts';
 import { absoluteUrl, locationNode, OG_IMAGE, SITE_URL } from '@/lib/seo';
 
 /**
@@ -139,93 +140,97 @@ const ManualTherapyLocationPage = ({ slug }) => {
         <script type="application/ld+json">{JSON.stringify(graph)}</script>
       </Helmet>
 
-      <article className="bg-deep-black text-off-white pt-32 pb-20 md:pt-40">
-        <div className="container mx-auto px-6 md:px-8 max-w-3xl">
-          <nav aria-label="Fil d’Ariane" className="text-xs text-off-white/40 mb-8">
-            <Link to="/" className="hover:text-gold transition-colors">Accueil</Link> / <span>{page.h1}</span>
-          </nav>
+      <div className="bg-deep-black text-off-white">
+        <PageHero
+          crumb={page.h1}
+          eyebrow="Kinésithérapie manuelle"
+          title={page.h1.split(' à ')[0]}
+          accent={`à ${page.h1.split(' à ').slice(1).join(' à ')}`}
+          intro={page.intro}
+          chips={['Master en thérapie manuelle', 'Séances de 30 minutes', 'Cabinet conventionné']}
+        >
+          <PrimaryButton href={NAP.doctolibUrl}>Prendre rendez-vous</PrimaryButton>
+          <SecondaryButton href={`tel:${NAP.phoneRaw}`}>{NAP.phoneDisplay}</SecondaryButton>
+        </PageHero>
 
-          <h1 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold leading-tight mb-6">
-            {page.h1} <span className="gold-gradient-text">— kinésithérapie manuelle</span>
-          </h1>
-          <p className="text-off-white/70 text-lg font-light leading-relaxed mb-4">{page.intro}</p>
-          <p className="text-off-white/70 font-light leading-relaxed mb-10">
-            Je suis kinésithérapeute, titulaire d’un Master en Thérapie Manuelle Orthopédique (UCLouvain). Chaque séance est individuelle,
-            d’une durée de 30 minutes, avec un seul patient à la fois.
-          </p>
-
-          <div className="flex flex-wrap gap-4 mb-14">
-            <a
-              href={NAP.doctolibUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block bg-gold text-deep-black px-6 py-3 text-sm font-semibold tracking-wide hover:bg-gold-light transition-colors"
-            >
-              Prendre rendez-vous
-            </a>
-            <a
-              href={`tel:${NAP.phoneRaw}`}
-              className="inline-block border border-gold/40 text-gold px-6 py-3 text-sm font-semibold tracking-wide hover:border-gold transition-colors"
-            >
-              {NAP.phoneDisplay}
-            </a>
-          </div>
-
-          <h2 className="font-display text-3xl font-bold mb-4">Ce que comprend la thérapie manuelle</h2>
-          <ul className="list-disc pl-6 space-y-2 text-off-white/65 font-light mb-10">
-            {techniques.map((t) => <li key={t}>{t}</li>)}
-          </ul>
-
-          <h2 className="font-display text-3xl font-bold mb-4">Pour quelles douleurs ?</h2>
-          <ul className="list-disc pl-6 space-y-2 text-off-white/65 font-light mb-4">
-            {indications.map((i) => <li key={i}>{i}</li>)}
-          </ul>
-          <p className="text-off-white/65 font-light leading-relaxed mb-10">
-            Le détail des situations prises en charge est sur la page{' '}
-            <Link to="/pathologies-traitees" className="text-gold hover:text-gold-light">pathologies traitées</Link>.
-            Le dry needling peut compléter la séance quand il est indiqué :{' '}
-            <Link to={page.dn.path} className="text-gold hover:text-gold-light">{page.dn.label}</Link>.
-          </p>
-
-          <h2 className="font-display text-3xl font-bold mb-4">Déroulé d’une séance</h2>
-          <ol className="list-decimal pl-6 space-y-2 text-off-white/65 font-light mb-10">
-            <li>Bilan : interrogatoire, examen clinique, recherche de signes d’alerte.</li>
-            <li>Choix des techniques, expliquées avant d’être réalisées, avec votre accord.</li>
-            <li>Traitement manuel et exercices, puis conseils pour les jours suivants.</li>
-            <li>Réévaluation régulière, et réorientation vers votre médecin si l’évolution n’est pas satisfaisante.</li>
-          </ol>
-
-          <h2 className="font-display text-3xl font-bold mb-4">Tarifs et remboursement</h2>
-          <p className="text-off-white/65 font-light leading-relaxed mb-10">
-            Cabinet conventionné : part Assurance Maladie d’environ {NAP.conventionFee} et dépassement hors nomenclature de {NAP.overrunFee}, soit
-            environ {NAP.totalFee} par séance. Les informations tarifaires vous sont données avant la première séance.
-          </p>
-
-          <h2 className="font-display text-3xl font-bold mb-4">{page.accessTitle}</h2>
-          <address className="not-italic text-off-white/80 mb-2">
-            {loc.streetAddress}, {loc.postalCode} {loc.city}
-          </address>
-          <p className="text-off-white/65 font-light mb-10">{page.access}</p>
-
-          <h2 className="font-display text-3xl font-bold mb-6">Questions fréquentes</h2>
-          <div className="space-y-6 mb-12">
-            {questions.map((item) => (
-              <div key={item.q}>
-                <h3 className="text-off-white font-semibold mb-1">{item.q}</h3>
-                <p className="text-off-white/60 font-light leading-relaxed">{item.a}</p>
-              </div>
+        <Section>
+          <SectionHeading eyebrow="Les techniques" sub="Chaque séance est individuelle, avec un seul patient à la fois.">
+            Ce que comprend la thérapie manuelle
+          </SectionHeading>
+          <div className="grid md:grid-cols-2 gap-5">
+            {techniques.map((t) => (
+              <Card key={t} className="p-7">
+                <Dot />
+                <p className="text-off-white/75 font-light leading-relaxed">{t}</p>
+              </Card>
             ))}
           </div>
+        </Section>
 
-          <p className="text-off-white/50 text-sm font-light border-t border-white/10 pt-6">
-            <Link to={page.other.path} className="text-gold hover:text-gold-light">{page.other.label}</Link>
-            {' · '}
-            <Link to="/blog/therapie-manuelle-kinesitherapeute-lyon" className="text-gold hover:text-gold-light">Thérapie manuelle : ce que dit la recherche</Link>
-            {' · '}
-            <Link to="/blog/kine-ou-osteopathe-difference" className="text-gold hover:text-gold-light">Kiné ou ostéopathe ?</Link>
+        <Section alt>
+          <SectionHeading eyebrow="Indications">Pour quelles douleurs ?</SectionHeading>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mb-8">
+            {indications.map((i) => (
+              <Card key={i} className="p-7">
+                <Dot />
+                <p className="text-off-white/75 font-light leading-relaxed">{i}</p>
+              </Card>
+            ))}
+          </div>
+          <p className="text-off-white/55 font-light leading-relaxed max-w-3xl">
+            Le détail des situations prises en charge est sur la page{' '}
+            <Link to="/pathologies-traitees" className="text-gold hover:text-gold-light">douleurs prises en charge</Link>. Le dry needling peut
+            compléter la séance quand il est indiqué : <Link to={page.dn.path} className="text-gold hover:text-gold-light">{page.dn.label}</Link>.
           </p>
-        </div>
-      </article>
+        </Section>
+
+        <Section>
+          <SectionHeading eyebrow="En pratique">Déroulé d’une séance</SectionHeading>
+          <Steps
+            items={[
+              'Bilan : interrogatoire, examen clinique, recherche de signes d’alerte.',
+              'Choix des techniques, expliquées avant d’être réalisées, avec votre accord.',
+              'Traitement manuel et exercices, puis conseils pour les jours suivants.',
+              'Réévaluation régulière, et réorientation vers votre médecin si l’évolution n’est pas satisfaisante.',
+            ]}
+          />
+        </Section>
+
+        <Section alt>
+          <div className="grid md:grid-cols-2 gap-6">
+            <Card className="p-8">
+              <h2 className="font-display text-3xl font-bold text-off-white mb-4">Tarifs et remboursement</h2>
+              <p className="text-off-white/60 font-light leading-relaxed">
+                Cabinet conventionné : part Assurance Maladie d’environ {NAP.conventionFee} et dépassement hors nomenclature de {NAP.overrunFee}, soit
+                environ {NAP.totalFee} par séance. Les informations tarifaires vous sont données avant la première séance.
+              </p>
+            </Card>
+            <Card className="p-8">
+              <h2 className="font-display text-3xl font-bold text-off-white mb-4">{page.accessTitle}</h2>
+              <address className="not-italic text-off-white/85 mb-4">
+                {loc.streetAddress}, {loc.postalCode} {loc.city}
+              </address>
+              <p className="text-off-white/60 font-light text-sm leading-relaxed">{page.access}</p>
+            </Card>
+          </div>
+        </Section>
+
+        <Section>
+          <SectionHeading eyebrow="FAQ">Questions fréquentes</SectionHeading>
+          <Faq items={questions} />
+        </Section>
+
+        <Section alt>
+          <RelatedLinks
+            links={[
+              { to: page.other.path, label: page.other.label },
+              { to: page.dn.path, label: page.dn.label },
+              { to: '/blog/therapie-manuelle-kinesitherapeute-lyon', label: 'Thérapie manuelle : ce que dit la recherche' },
+              { to: '/blog/kine-ou-osteopathe-difference', label: 'Kiné ou ostéopathe ?' },
+            ]}
+          />
+        </Section>
+      </div>
     </>
   );
 };

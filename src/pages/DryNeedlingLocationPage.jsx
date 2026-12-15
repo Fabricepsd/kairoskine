@@ -2,6 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
 import { NAP, LOCATIONS } from '@/config/nap';
+import { PageHero, Section, SectionHeading, Card, Dot, Steps, Faq, RelatedLinks, PrimaryButton, SecondaryButton } from '@/components/ui/PageParts';
 import { absoluteUrl, locationNode, OG_IMAGE, SITE_URL } from '@/lib/seo';
 
 /**
@@ -139,95 +140,94 @@ const DryNeedlingLocationPage = ({ slug }) => {
         <script type="application/ld+json">{JSON.stringify(graph)}</script>
       </Helmet>
 
-      <article className="bg-deep-black text-off-white pt-32 pb-20 md:pt-40">
-        <div className="container mx-auto px-6 md:px-8 max-w-3xl">
-          <nav aria-label="Fil d’Ariane" className="text-xs text-off-white/40 mb-8">
-            <Link to="/" className="hover:text-gold transition-colors">Accueil</Link> / <span>{page.h1}</span>
-          </nav>
+      <div className="bg-deep-black text-off-white">
+        <PageHero
+          crumb={page.h1}
+          eyebrow="Puncture sèche"
+          title={page.h1.split(' à ')[0]}
+          accent={`à ${page.h1.split(' à ').slice(1).join(' à ')}`}
+          intro={page.intro}
+          chips={['Séances de 30 minutes', 'Un patient à la fois', 'Cabinet conventionné']}
+        >
+          <PrimaryButton href={NAP.doctolibUrl}>Prendre rendez-vous</PrimaryButton>
+          <SecondaryButton href={`tel:${NAP.phoneRaw}`}>{NAP.phoneDisplay}</SecondaryButton>
+        </PageHero>
 
-          <h1 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold leading-tight mb-6">
-            {page.h1} <span className="gold-gradient-text">— puncture sèche</span>
-          </h1>
-          <p className="text-off-white/70 text-lg font-light leading-relaxed mb-4">{page.intro}</p>
-          <p className="text-off-white/70 font-light leading-relaxed mb-10">
-            Je suis kinésithérapeute (Master en Thérapie Manuelle Orthopédique, UCLouvain) et j’associe thérapie manuelle et dry needling
-            dans des séances individuelles de 30 minutes.
-          </p>
-
-          <div className="flex flex-wrap gap-4 mb-14">
-            <a
-              href={NAP.doctolibUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block bg-gold text-deep-black px-6 py-3 text-sm font-semibold tracking-wide hover:bg-gold-light transition-colors"
-            >
-              Prendre rendez-vous
-            </a>
-            <a
-              href={`tel:${NAP.phoneRaw}`}
-              className="inline-block border border-gold/40 text-gold px-6 py-3 text-sm font-semibold tracking-wide hover:border-gold transition-colors"
-            >
-              {NAP.phoneDisplay}
-            </a>
-          </div>
-
-          <h2 className="font-display text-3xl font-bold mb-4">Qu’est-ce que le dry needling ?</h2>
-          <p className="text-off-white/65 font-light leading-relaxed mb-10">
+        <Section>
+          <SectionHeading eyebrow="La technique">Qu’est-ce que le dry needling ?</SectionHeading>
+          <p className="text-off-white/65 font-light leading-relaxed text-lg max-w-3xl mb-5">
             Le dry needling, ou puncture sèche, consiste à insérer une aiguille fine, sans produit injecté, dans un point trigger myofascial
             (une zone musculaire contractée et douloureuse). L’objectif est de diminuer la douleur et la tension locale et de retrouver de
             l’amplitude. Il est utilisé en complément de la thérapie manuelle et des exercices, jamais seul.
           </p>
-
-          <h2 className="font-display text-3xl font-bold mb-4">Pour quelles douleurs ?</h2>
-          <ul className="list-disc pl-6 space-y-2 text-off-white/65 font-light mb-10">
-            {indications.map((i) => <li key={i}>{i}</li>)}
-          </ul>
-
-          <h2 className="font-display text-3xl font-bold mb-4">Déroulé d’une séance</h2>
-          <ol className="list-decimal pl-6 space-y-2 text-off-white/65 font-light mb-10">
-            <li>Bilan : interrogatoire, examen clinique ciblé, recherche des points trigger.</li>
-            <li>Choix du traitement : le dry needling n’est proposé que s’il est indiqué et que vous êtes d’accord.</li>
-            <li>Séance de 30 minutes en individuel : aiguilles à usage unique, thérapie manuelle associée, conseils et exercices.</li>
-            <li>Réévaluation en cours de protocole (3 à 6 séances en général) et réorientation si l’amélioration est insuffisante.</li>
-          </ol>
-
-          <h2 className="font-display text-3xl font-bold mb-4">Tarifs et remboursement</h2>
-          <p className="text-off-white/65 font-light leading-relaxed mb-10">
-            Cabinet conventionné : part Assurance Maladie d’environ {NAP.conventionFee} et dépassement hors nomenclature de {NAP.overrunFee}, soit
-            environ {NAP.totalFee} par séance. Le dry needling est inclus dans la séance. Les informations tarifaires vous sont données
-            avant la première séance.
+          <p className="text-off-white/50 font-light leading-relaxed max-w-3xl">
+            Je suis kinésithérapeute (Master en Thérapie Manuelle Orthopédique, UCLouvain) et j’associe thérapie manuelle et dry needling
+            dans des séances individuelles de 30 minutes.
           </p>
+        </Section>
 
-          <h2 className="font-display text-3xl font-bold mb-4">{page.accessTitle}</h2>
-          <address className="not-italic text-off-white/80 mb-3">
-            {loc.streetAddress}, {loc.postalCode} {loc.city}
-          </address>
-          <ul className="list-disc pl-6 space-y-2 text-off-white/65 font-light mb-10">
-            {page.access.map((a) => <li key={a}>{a}</li>)}
-          </ul>
-
-          <h2 className="font-display text-3xl font-bold mb-6">Questions fréquentes</h2>
-          <div className="space-y-6 mb-12">
-            {questions.map((item) => (
-              <div key={item.q}>
-                <h3 className="text-off-white font-semibold mb-1">{item.q}</h3>
-                <p className="text-off-white/60 font-light leading-relaxed">{item.a}</p>
-              </div>
+        <Section alt>
+          <SectionHeading eyebrow="Indications">Pour quelles douleurs ?</SectionHeading>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {indications.map((i) => (
+              <Card key={i} className="p-7">
+                <Dot />
+                <p className="text-off-white/75 font-light leading-relaxed">{i}</p>
+              </Card>
             ))}
           </div>
+        </Section>
 
-          <p className="text-off-white/50 text-sm font-light border-t border-white/10 pt-6">
-            Vous consultez aussi à proximité de l’autre cabinet ?{' '}
-            <Link to={page.other.path} className="text-gold hover:text-gold-light">{page.otherLabel}</Link>
-            {' · '}
-            <Link to={page.manual.path} className="text-gold hover:text-gold-light">{page.manual.label}</Link>
-            {' · '}
-            <Link to="/pathologies-traitees" className="text-gold hover:text-gold-light">Douleurs prises en charge</Link>
-            {' · '}
-            <Link to="/blog/dry-needling-kinesitherapie-lyon" className="text-gold hover:text-gold-light">Dry needling : mécanisme et preuves scientifiques</Link>
-          </p>
-        </div>
-      </article>
+        <Section>
+          <SectionHeading eyebrow="En pratique">Déroulé d’une séance</SectionHeading>
+          <Steps
+            items={[
+              'Bilan : interrogatoire, examen clinique ciblé, recherche des points trigger.',
+              'Choix du traitement : le dry needling n’est proposé que s’il est indiqué et que vous êtes d’accord.',
+              'Séance de 30 minutes en individuel : aiguilles à usage unique, thérapie manuelle associée, conseils et exercices.',
+              'Réévaluation en cours de protocole (3 à 6 séances en général) et réorientation si l’amélioration est insuffisante.',
+            ]}
+          />
+        </Section>
+
+        <Section alt>
+          <div className="grid md:grid-cols-2 gap-6">
+            <Card className="p-8">
+              <h2 className="font-display text-3xl font-bold text-off-white mb-4">Tarifs et remboursement</h2>
+              <p className="text-off-white/60 font-light leading-relaxed">
+                Cabinet conventionné : part Assurance Maladie d’environ {NAP.conventionFee} et dépassement hors nomenclature de {NAP.overrunFee}, soit
+                environ {NAP.totalFee} par séance. Le dry needling est inclus dans la séance. Les informations tarifaires vous sont données
+                avant la première séance.
+              </p>
+            </Card>
+            <Card className="p-8">
+              <h2 className="font-display text-3xl font-bold text-off-white mb-4">{page.accessTitle}</h2>
+              <address className="not-italic text-off-white/85 mb-4">
+                {loc.streetAddress}, {loc.postalCode} {loc.city}
+              </address>
+              <ul className="space-y-2 text-off-white/60 font-light text-sm leading-relaxed">
+                {page.access.map((a) => <li key={a}>{a}</li>)}
+              </ul>
+            </Card>
+          </div>
+        </Section>
+
+        <Section>
+          <SectionHeading eyebrow="FAQ">Questions fréquentes</SectionHeading>
+          <Faq items={questions} />
+        </Section>
+
+        <Section alt>
+          <RelatedLinks
+            links={[
+              { to: page.other.path, label: page.otherLabel },
+              { to: page.manual.path, label: page.manual.label },
+              { to: '/pathologies-traitees', label: 'Douleurs prises en charge' },
+              { to: '/blog/dry-needling-kinesitherapie-lyon', label: 'Dry needling : mécanisme et preuves' },
+            ]}
+          />
+        </Section>
+      </div>
     </>
   );
 };
