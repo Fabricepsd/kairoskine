@@ -60,7 +60,7 @@ const BrignaisAbout = () => {
                   />
                 )}
                 <img
-                  src="/photofab-new.jpg"
+                  src="/photofab-new.webp"
                   alt="Fabrice PONSODA — Kinésithérapeute spécialisé Saint-Genis-Laval"
                   loading="lazy"
                   decoding="async"

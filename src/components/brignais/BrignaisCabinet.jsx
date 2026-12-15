@@ -24,7 +24,7 @@ const BrignaisCabinet = () => {
               style={{ clipPath: 'polygon(0 0, calc(100% - 24px) 0, 100% 24px, 100% 100%, 24px 100%, 0 calc(100% - 24px))' }}
             >
               <img
-                src="/cabinet-salle.jpg"
+                src="/cabinet-salle.webp"
                 alt="Salle de consultation KAIROS KINÉ — Saint-Genis-Laval"
                 loading="lazy"
                 decoding="async"
