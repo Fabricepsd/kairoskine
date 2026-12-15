@@ -2,6 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
 import { NAP } from '@/config/nap';
+import { PageHero, Section, SectionHeading, Card, Dot, PrimaryButton, SecondaryButton } from '@/components/ui/PageParts';
 import { absoluteUrl, businessGraph, OG_IMAGE, SITE_URL } from '@/lib/seo';
 
 const title = 'Douleurs traitées : dos, nuque, épaule, sciatique — Kiné Lyon 7 & Saint-Genis-Laval | KAIROS KINÉ';
@@ -92,68 +93,62 @@ const PathologiesPage = () => {
         <script type="application/ld+json">{JSON.stringify(graph)}</script>
       </Helmet>
 
-      <article className="bg-deep-black text-off-white pt-32 pb-20 md:pt-40">
-        <div className="container mx-auto px-6 md:px-8 max-w-3xl">
-          <nav aria-label="Fil d’Ariane" className="text-xs text-off-white/40 mb-8">
-            <Link to="/" className="hover:text-gold transition-colors">Accueil</Link> / <span>Douleurs traitées</span>
-          </nav>
+      <div className="bg-deep-black text-off-white">
+        <PageHero
+          crumb="Douleurs traitées"
+          eyebrow="Spécialisation"
+          title="Douleurs prises en charge"
+          accent="au cabinet"
+          intro="Je reçois à Lyon 7 et à Saint-Genis-Laval pour des douleurs musculo-squelettiques du dos, de la nuque, de l’épaule et des membres, avec la thérapie manuelle, les exercices et, quand il est indiqué, le dry needling."
+          chips={['Lyon 7', 'Saint-Genis-Laval', 'Sur ordonnance']}
+        >
+          <PrimaryButton href={NAP.doctolibUrl}>Prendre rendez-vous</PrimaryButton>
+          <SecondaryButton href={`tel:${NAP.phoneRaw}`}>{NAP.phoneDisplay}</SecondaryButton>
+        </PageHero>
 
-          <h1 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold leading-tight mb-6">
-            Douleurs prises en charge <span className="gold-gradient-text">au cabinet</span>
-          </h1>
-          <p className="text-off-white/70 text-lg font-light leading-relaxed mb-4">
-            Je reçois à Lyon 7 et à Saint-Genis-Laval pour des douleurs musculo-squelettiques du dos, de la nuque, de l’épaule et des
-            membres, avec la thérapie manuelle, les exercices et, quand il est indiqué, le dry needling.
-          </p>
-          <p className="text-off-white/70 font-light leading-relaxed mb-12">
+        <Section>
+          <p className="text-off-white/45 font-light text-sm max-w-3xl mb-10">
             Les informations de cette page sont générales et ne remplacent pas un avis médical. Chaque situation est évaluée lors du bilan,
             et je vous réoriente vers votre médecin quand c’est nécessaire.
           </p>
-
-          <ul className="space-y-8 mb-14">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
             {items.map((i) => (
-              <li key={i.slug}>
-                <h2 className="font-display text-2xl font-bold mb-1">{i.name}</h2>
-                <p className="text-off-white/65 font-light leading-relaxed mb-2">{i.text}</p>
-                <Link to={`/blog/${i.slug}`} className="text-gold hover:text-gold-light text-sm">
-                  Lire le guide complet
-                </Link>
-              </li>
+              <Link key={i.slug} to={`/blog/${i.slug}`} className="group block h-full">
+                <Card className="p-7 h-full flex flex-col group-hover:border-gold/30">
+                  <Dot />
+                  <h2 className="text-off-white font-semibold uppercase tracking-wider text-sm mb-3 group-hover:text-gold transition-colors duration-300">
+                    {i.name}
+                  </h2>
+                  <p className="text-off-white/50 text-sm leading-relaxed font-light mb-6">{i.text}</p>
+                  <span className="mt-auto text-gold text-sm">Lire le guide complet →</span>
+                </Card>
+              </Link>
             ))}
-          </ul>
-
-          <h2 className="font-display text-3xl font-bold mb-4">Les soins proposés</h2>
-          <ul className="list-disc pl-6 space-y-2 text-off-white/65 font-light mb-12">
-            <li>
-              Thérapie manuelle : <Link to="/therapie-manuelle-lyon" className="text-gold hover:text-gold-light">Lyon 7</Link>
-              {' · '}
-              <Link to="/therapie-manuelle-saint-genis-laval" className="text-gold hover:text-gold-light">Saint-Genis-Laval</Link>
-            </li>
-            <li>
-              Dry needling : <Link to="/dry-needling-lyon" className="text-gold hover:text-gold-light">Lyon 7</Link>
-              {' · '}
-              <Link to="/dry-needling-saint-genis-laval" className="text-gold hover:text-gold-light">Saint-Genis-Laval</Link>
-            </li>
-          </ul>
-
-          <div className="flex flex-wrap gap-4">
-            <a
-              href={NAP.doctolibUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block bg-gold text-deep-black px-6 py-3 text-sm font-semibold tracking-wide hover:bg-gold-light transition-colors"
-            >
-              Prendre rendez-vous
-            </a>
-            <a
-              href={`tel:${NAP.phoneRaw}`}
-              className="inline-block border border-gold/40 text-gold px-6 py-3 text-sm font-semibold tracking-wide hover:border-gold transition-colors"
-            >
-              {NAP.phoneDisplay}
-            </a>
           </div>
-        </div>
-      </article>
+        </Section>
+
+        <Section alt>
+          <SectionHeading eyebrow="Les soins" sub="Les mêmes séances individuelles de 30 minutes dans les deux cabinets.">
+            Thérapie manuelle et dry needling
+          </SectionHeading>
+          <div className="grid md:grid-cols-2 gap-6">
+            <Card className="p-8">
+              <h3 className="font-display text-3xl text-off-white mb-4">Thérapie manuelle</h3>
+              <ul className="space-y-3 text-sm">
+                <li><Link to="/therapie-manuelle-lyon" className="text-gold hover:text-gold-light">Lyon 7 →</Link></li>
+                <li><Link to="/therapie-manuelle-saint-genis-laval" className="text-gold hover:text-gold-light">Saint-Genis-Laval →</Link></li>
+              </ul>
+            </Card>
+            <Card className="p-8">
+              <h3 className="font-display text-3xl text-off-white mb-4">Dry needling</h3>
+              <ul className="space-y-3 text-sm">
+                <li><Link to="/dry-needling-lyon" className="text-gold hover:text-gold-light">Lyon 7 →</Link></li>
+                <li><Link to="/dry-needling-saint-genis-laval" className="text-gold hover:text-gold-light">Saint-Genis-Laval →</Link></li>
+              </ul>
+            </Card>
+          </div>
+        </Section>
+      </div>
     </>
   );
 };
