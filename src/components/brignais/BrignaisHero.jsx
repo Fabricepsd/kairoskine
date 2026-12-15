@@ -27,19 +27,6 @@ const BrignaisHero = () => {
   const titleWords = ['Une', 'prise', 'en', 'charge', 'ciblée'];
   const titleWordGold = 'de vos douleurs musculo-squelettiques';
 
-  const containerVariants = {
-    hidden: {},
-    visible: { transition: { staggerChildren: prefersReducedMotion ? 0.04 : 0.1, delayChildren: prefersReducedMotion ? 0.1 : 0.3 } }
-  };
-
-  const wordVariants = {
-    hidden: prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: 40, filter: 'blur(8px)' },
-    visible: {
-      opacity: 1, y: 0, filter: 'blur(0px)',
-      transition: { duration: prefersReducedMotion ? 0.3 : 0.8, ease: [0.16, 1, 0.3, 1] }
-    }
-  };
-
   return (
     <section ref={ref} id="brignais-hero" className="relative w-full min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background */}
@@ -90,58 +77,44 @@ const BrignaisHero = () => {
         className="relative z-10 w-full container mx-auto px-6 md:px-8 text-center max-w-5xl py-32"
       >
         {/* Badge */}
-        <motion.div
-          initial={{ opacity: 0, scale: 0.8 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.6, delay: 0.1 }}
-          className="flex justify-center mb-10"
-        >
+        <div className="hero-in flex justify-center mb-10" style={{ '--hero-d': '0.6s', '--hero-delay': '0.1s', '--hero-y': '0px', '--hero-s': 0.8 }}>
           <div className="inline-flex items-center gap-3 py-2 px-5 rounded-full glass-gold">
             <span className="w-1.5 h-1.5 rounded-full bg-gold animate-pulse-ring" />
             <span className="text-gold text-[10px] sm:text-xs font-semibold tracking-[0.3em] uppercase">
               Kinésithérapeute spécialisé — Lyon 7 &amp; Saint-Genis-Laval
             </span>
           </div>
-        </motion.div>
+        </div>
 
         {/* Title */}
-        <motion.div variants={containerVariants} initial="hidden" animate="visible" className="mb-6">
+        <div className="mb-6">
           <h1 className="font-display text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-bold leading-[0.95] tracking-tight">
             <span className="flex flex-wrap justify-center gap-x-4 text-off-white">
               {titleWords.map((word, i) => (
-                <motion.span key={i} variants={wordVariants}>{word}</motion.span>
+                <span key={i} className="hero-in" style={{ '--hero-delay': `${0.3 + i * 0.1}s`, '--hero-y': '40px', '--hero-blur': '8px' }}>{word}</span>
               ))}
             </span>
-            <motion.span variants={wordVariants} className="block gold-gradient-text-animated mt-2 text-3xl sm:text-4xl md:text-5xl lg:text-6xl">
+            <span className="hero-in block gold-gradient-text-animated mt-2 text-3xl sm:text-4xl md:text-5xl lg:text-6xl" style={{ '--hero-delay': `${0.3 + titleWords.length * 0.1}s`, '--hero-y': '40px', '--hero-blur': '8px' }}>
               {titleWordGold}
-            </motion.span>
+            </span>
           </h1>
-        </motion.div>
+        </div>
 
         {/* Separator */}
-        <motion.div
-          initial={{ scaleX: 0 }}
-          animate={{ scaleX: 1 }}
-          transition={{ duration: 1, delay: 1, ease: [0.16, 1, 0.3, 1] }}
-          className="mx-auto mb-8 h-[1px] w-24 bg-gold/50 origin-left"
-        />
+        <div className="hero-line mx-auto mb-8 h-[1px] w-24 bg-gold/50 origin-left" />
 
         {/* Subtitle */}
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 1.1 }}
-          className="text-base sm:text-lg md:text-xl text-off-white/70 mb-12 font-light max-w-2xl mx-auto leading-relaxed tracking-wide"
+        <p
+          className="hero-in text-base sm:text-lg md:text-xl text-off-white/70 mb-12 font-light max-w-2xl mx-auto leading-relaxed tracking-wide"
+          style={{ '--hero-delay': '1.1s' }}
         >
           Dry needling, thérapie manuelle et rééducation ciblée, combinés dans un protocole court : l'objectif n'est pas de vous revoir 15 fois. Prise en charge individuelle 30 minutes.
-        </motion.p>
+        </p>
 
         {/* CTA */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 1.3 }}
-          className="flex flex-col sm:flex-row items-center justify-center gap-4"
+        <div
+          className="hero-in flex flex-col sm:flex-row items-center justify-center gap-4"
+          style={{ '--hero-delay': '1.3s', '--hero-y': '30px' }}
         >
           <motion.button
             whileHover={{ scale: 1.04, boxShadow: '0 0 30px rgba(150, 165, 117,0.3)' }}
@@ -165,7 +138,7 @@ const BrignaisHero = () => {
               <path d="M5 12H19M13 6l6 6-6 6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </motion.button>
-        </motion.div>
+        </div>
       </motion.div>
 
       {/* Scroll indicator */}

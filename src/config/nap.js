@@ -97,3 +97,12 @@ export const postalAddressOf = (loc) => ({
 
 /** Identifiant de profil Doctolib / réseaux — pour sameAs */
 export const SAME_AS = [NAP.doctolibUrl, NAP.instagramUrl];
+
+/** Horaires d'ouverture, identiques sur les deux cabinets (fiche Google). */
+export const OPENING_HOURS = [
+  { days: ['Monday'], label: 'Lundi', opens: '09:00', closes: '17:30' },
+  { days: ['Tuesday'], label: 'Mardi', opens: '13:00', closes: '19:30' },
+  { days: ['Wednesday'], label: 'Mercredi', opens: '09:00', closes: '18:00' },
+  { days: ['Thursday'], label: 'Jeudi', opens: '13:00', closes: '19:00' },
+  { days: ['Friday'], label: 'Vendredi', opens: '09:00', closes: '12:30' },
+];

@@ -2,7 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
 import { NAP } from '@/config/nap';
-import { PageHero, Section, SectionHeading, Card, Dot, PrimaryButton, SecondaryButton } from '@/components/ui/PageParts';
+import { PageHero, Section, SectionHeading, Card, Dot, PrimaryButton, SecondaryButton, DirectAccessSection } from '@/components/ui/PageParts';
 import { absoluteUrl, businessGraph, OG_IMAGE, SITE_URL } from '@/lib/seo';
 
 const title = 'Douleurs traitées : dos, nuque, épaule, sciatique — Kiné Lyon 7 & Saint-Genis-Laval | KAIROS KINÉ';
@@ -100,7 +100,7 @@ const PathologiesPage = () => {
           title="Douleurs prises en charge"
           accent="au cabinet"
           intro="Je reçois à Lyon 7 et à Saint-Genis-Laval pour des douleurs musculo-squelettiques du dos, de la nuque, de l’épaule et des membres, avec la thérapie manuelle, les exercices et, quand il est indiqué, le dry needling."
-          chips={['Lyon 7', 'Saint-Genis-Laval', 'Sur ordonnance']}
+          chips={['Lyon 7', 'Saint-Genis-Laval', 'Accès direct, sans ordonnance']}
         >
           <PrimaryButton href={NAP.doctolibUrl}>Prendre rendez-vous</PrimaryButton>
           <SecondaryButton href={`tel:${NAP.phoneRaw}`}>{NAP.phoneDisplay}</SecondaryButton>
@@ -148,6 +148,7 @@ const PathologiesPage = () => {
             </Card>
           </div>
         </Section>
+        <DirectAccessSection />
       </div>
     </>
   );

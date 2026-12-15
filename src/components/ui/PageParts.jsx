@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { DIRECT_ACCESS_POINTS } from '@/data/directAccess';
 
 /** Éléments visuels partagés (même langage que la page d'accueil), sans animation JS : visibles dès le HTML prérendu. */
 
@@ -121,4 +122,25 @@ export const RelatedLinks = ({ links }) => (
       <Link key={l.to} to={l.to} className="text-gold hover:text-gold-light transition-colors">{l.label} →</Link>
     ))}
   </div>
+);
+
+/** Explication de l'accès direct (sans ordonnance). */
+export const DirectAccessSection = ({ alt = false }) => (
+  <Section alt={alt}>
+    <SectionHeading
+      eyebrow="Accès direct"
+      sub="Vous pouvez consulter sans ordonnance. Si vous en avez une, c’est bien sûr possible aussi."
+    >
+      Venir sans ordonnance
+    </SectionHeading>
+    <div className="grid md:grid-cols-2 gap-5">
+      {DIRECT_ACCESS_POINTS.map((pt) => (
+        <Card key={pt.title} className="p-7">
+          <Dot />
+          <h3 className="text-off-white font-semibold uppercase tracking-wider text-sm mb-3">{pt.title}</h3>
+          <p className="text-off-white/60 font-light leading-relaxed">{pt.text}</p>
+        </Card>
+      ))}
+    </div>
+  </Section>
 );
